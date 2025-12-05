@@ -1,0 +1,1678 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.2 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{cms/global//global/global}
+    \entry{Adamopoulou2020}{inproceedings}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=71852b18d494d375dafb1fd51bbf6ffa}{%
+           family={Adamopoulou},
+           familyi={A\bibinitperiod},
+           given={Eleni},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cefe13b8082c0035d480cb67914bef14}{%
+           family={Moussiades},
+           familyi={M\bibinitperiod},
+           given={Lefteris},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{c928a47bbfed8c804e8e5ed85a3b5fc7}
+      \strng{fullhash}{c928a47bbfed8c804e8e5ed85a3b5fc7}
+      \strng{bibnamehash}{c928a47bbfed8c804e8e5ed85a3b5fc7}
+      \strng{authorbibnamehash}{c928a47bbfed8c804e8e5ed85a3b5fc7}
+      \strng{authornamehash}{c928a47bbfed8c804e8e5ed85a3b5fc7}
+      \strng{authorfullhash}{c928a47bbfed8c804e8e5ed85a3b5fc7}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{IFIP Advances in Information and Communication Technology}
+      \field{isbn}{9783030491857}
+      \field{issn}{1868422X}
+      \field{title}{An Overview of Chatbot Technology}
+      \field{volume}{584 IFIP}
+      \field{year}{2020}
+      \field{pages}{373\bibrangedash 383}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1007/978-3-030-49186-4_31
+      \endverb
+      \keyw{Artificial Intelligence,Chatbot,Chatbot architecture,Machine learning,NLU}
+    \endentry
+    \entry{MuhdiAgung2023}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=6c56cad7db42e5e5c09a51d941da9e65}{%
+           family={Agung},
+           familyi={A\bibinitperiod},
+           given={Qusuma\bibnamedelimb Astuti\bibnamedelima Muhdi},
+           giveni={Q\bibinitperiod\bibinitdelim A\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8b8743a09e500123e2e330dc02a7feb2}{%
+           family={Nur’Aini},
+           familyi={N\bibinitperiod},
+           given={Siti},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5a257c7936d61697ffcde903d04b4a85}{%
+           family={Wibowo},
+           familyi={W\bibinitperiod},
+           given={Danan\bibnamedelima Satriyo},
+           giveni={D\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Indonesian Journal Publisher}%
+      }
+      \strng{namehash}{bbbcf993e617b2888e4b286af84fc4c7}
+      \strng{fullhash}{bbbcf993e617b2888e4b286af84fc4c7}
+      \strng{bibnamehash}{bbbcf993e617b2888e4b286af84fc4c7}
+      \strng{authorbibnamehash}{bbbcf993e617b2888e4b286af84fc4c7}
+      \strng{authornamehash}{bbbcf993e617b2888e4b286af84fc4c7}
+      \strng{authorfullhash}{bbbcf993e617b2888e4b286af84fc4c7}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{issue}{3}
+      \field{journaltitle}{Jurnal Psikologi}
+      \field{month}{11}
+      \field{title}{Kecemasan Karir Mahasiswa Sarjana dan Mahasiswa Vokasi}
+      \field{volume}{1}
+      \field{year}{2023}
+      \field{pages}{7}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.47134/pjp.v1i3.2004
+      \endverb
+    \endentry
+    \entry{Amershi2019}{inproceedings}{}
+      \name{author}{13}{}{%
+        {{un=0,uniquepart=base,hash=7098a2847ed504c65ef57236d3a25cc9}{%
+           family={Amershi},
+           familyi={A\bibinitperiod},
+           given={Saleema},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=778e8be2f3cd256f5150fc97dcb895d8}{%
+           family={Weld},
+           familyi={W\bibinitperiod},
+           given={Dan},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=165361d691d4a5d98e02a777155e5441}{%
+           family={Vorvoreanu},
+           familyi={V\bibinitperiod},
+           given={Mihaela},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7dd00ba501e8437370a57922cf53347c}{%
+           family={Fourney},
+           familyi={F\bibinitperiod},
+           given={Adam},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d941a402863ff98390cb0dd78ee4ac3e}{%
+           family={Nushi},
+           familyi={N\bibinitperiod},
+           given={Besmira},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b380b9bac92a419b3f3cabdd4e693947}{%
+           family={Collisson},
+           familyi={C\bibinitperiod},
+           given={Penny},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=026d72ec4254ccec451433809f403bea}{%
+           family={Suh},
+           familyi={S\bibinitperiod},
+           given={Jina},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=82520bbf113f3d3fb8b17746a891669f}{%
+           family={Iqbal},
+           familyi={I\bibinitperiod},
+           given={Shamsi},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0dbb12d23afec11a5d82a2dc84df6a9d}{%
+           family={Bennett},
+           familyi={B\bibinitperiod},
+           given={Paul\bibnamedelima N.},
+           giveni={P\bibinitperiod\bibinitdelim N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0e3f2e4008eae58f045d17d431e2227c}{%
+           family={Inkpen},
+           familyi={I\bibinitperiod},
+           given={Kori},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1bbfc6d3550769a86de1bfe6a3fe890d}{%
+           family={Teevan},
+           familyi={T\bibinitperiod},
+           given={Jaime},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b7303591a255e96924bd4df41bd7da6c}{%
+           family={Kikin-Gil},
+           familyi={K\bibinithyphendelim G\bibinitperiod},
+           given={Ruth},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a2d47a50d998e20d2bfd01b71fffa12c}{%
+           family={Horvitz},
+           familyi={H\bibinitperiod},
+           given={Eric},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Association for Computing Machinery}%
+      }
+      \strng{namehash}{39cd4218b09c7c1d3953f7772678443d}
+      \strng{fullhash}{1dc40e4aa56cc994345925f9e98c06b0}
+      \strng{bibnamehash}{2788945b34daa906811bd9eb1fdf65eb}
+      \strng{authorbibnamehash}{2788945b34daa906811bd9eb1fdf65eb}
+      \strng{authornamehash}{39cd4218b09c7c1d3953f7772678443d}
+      \strng{authorfullhash}{1dc40e4aa56cc994345925f9e98c06b0}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Conference on Human Factors in Computing Systems - Proceedings}
+      \field{isbn}{9781450359702}
+      \field{month}{5}
+      \field{title}{Guidelines for human-AI interaction}
+      \field{year}{2019}
+      \verb{doi}
+      \verb 10.1145/3290605.3300233
+      \endverb
+      \keyw{AI-infused systems,Design guidelines,Human-AI interaction}
+    \endentry
+    \entry{Asyiah2025}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=756fe125d570b136af949213a4bcd777}{%
+           family={Asyiah¹},
+           familyi={A\bibinitperiod},
+           given={Syasya},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bb68f13104c876c19568c82e8243c110}{%
+           family={Nio²},
+           familyi={N\bibinitperiod},
+           given={Suci\bibnamedelima Rahma},
+           giveni={S\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{560a424e91e7fa84c699ddb783f5c80b}
+      \strng{fullhash}{560a424e91e7fa84c699ddb783f5c80b}
+      \strng{bibnamehash}{560a424e91e7fa84c699ddb783f5c80b}
+      \strng{authorbibnamehash}{560a424e91e7fa84c699ddb783f5c80b}
+      \strng{authornamehash}{560a424e91e7fa84c699ddb783f5c80b}
+      \strng{authorfullhash}{560a424e91e7fa84c699ddb783f5c80b}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{issn}{2988-2354}
+      \field{issue}{1}
+      \field{title}{CAUSALITA: Journal of Psychology HUBUNGAN DUKUNGAN SOSIAL DENGAN KECEMASAN KARIER PADA FRESH GRADUATEYANG SEDANG MENCARI KERJA DI KOTA PADANG}
+      \field{volume}{3}
+      \field{year}{2025}
+      \field{pages}{192}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.62260/causalita.v3i1.430
+      \endverb
+      \verb{urlraw}
+      \verb https://jurnal.causalita.com/index.php/cshttps://doi.org/10.62260/causalita.v3i1.430
+      \endverb
+      \verb{url}
+      \verb https://jurnal.causalita.com/index.php/cshttps://doi.org/10.62260/causalita.v3i1.430
+      \endverb
+    \endentry
+    \entry{Brown2020}{article}{}
+      \name{author}{31}{}{%
+        {{un=0,uniquepart=base,hash=7c16e8d36475e58d4f2d161e6ecb7704}{%
+           family={Brown},
+           familyi={B\bibinitperiod},
+           given={Tom\bibnamedelima B.},
+           giveni={T\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d4543c3bcd6aaf414da4296b349603e5}{%
+           family={Mann},
+           familyi={M\bibinitperiod},
+           given={Benjamin},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9ac58bd43db2434e8e1ffd6182c3fcda}{%
+           family={Ryder},
+           familyi={R\bibinitperiod},
+           given={Nick},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9ed243177743da3e650f1cff6376bb3c}{%
+           family={Subbiah},
+           familyi={S\bibinitperiod},
+           given={Melanie},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9e85370e215d552f72c95a2b63a37802}{%
+           family={Kaplan},
+           familyi={K\bibinitperiod},
+           given={Jared},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4164e43d8cf919f5e3f8d80f5ea23f36}{%
+           family={Dhariwal},
+           familyi={D\bibinitperiod},
+           given={Prafulla},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4ca421ceeb5b516dd8fc64bea5a23f2a}{%
+           family={Neelakantan},
+           familyi={N\bibinitperiod},
+           given={Arvind},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ab5d7d7b9cfeaad635c4a60e8950d7dd}{%
+           family={Shyam},
+           familyi={S\bibinitperiod},
+           given={Pranav},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3c1d9a663596faaf544c1a65aac581be}{%
+           family={Sastry},
+           familyi={S\bibinitperiod},
+           given={Girish},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1e84eff933be9f4887bf369cf181bf12}{%
+           family={Askell},
+           familyi={A\bibinitperiod},
+           given={Amanda},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=abe4801e322e893b23785fd6d0800b5c}{%
+           family={Agarwal},
+           familyi={A\bibinitperiod},
+           given={Sandhini},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=787b9715a98ea66a8d5e6bae042ae0b9}{%
+           family={Herbert-Voss},
+           familyi={H\bibinithyphendelim V\bibinitperiod},
+           given={Ariel},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c3a5cc5e520e0d1a9f8bbf377c74cd27}{%
+           family={Krueger},
+           familyi={K\bibinitperiod},
+           given={Gretchen},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=eb1d3044b466619459c76843f0e98bb9}{%
+           family={Henighan},
+           familyi={H\bibinitperiod},
+           given={Tom},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5c2f5c2e6d4a9ec8681377f8a8e5e6af}{%
+           family={Child},
+           familyi={C\bibinitperiod},
+           given={Rewon},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=82063a12702e7b2c026ae0ff03b8f102}{%
+           family={Ramesh},
+           familyi={R\bibinitperiod},
+           given={Aditya},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=18becbb5ea500211a8219e94dd0a975c}{%
+           family={Ziegler},
+           familyi={Z\bibinitperiod},
+           given={Daniel\bibnamedelima M.},
+           giveni={D\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=495187f3a2c93ddb8083bd18a5702527}{%
+           family={Wu},
+           familyi={W\bibinitperiod},
+           given={Jeffrey},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fdaff50f84c08440dcb5fad75b559780}{%
+           family={Winter},
+           familyi={W\bibinitperiod},
+           given={Clemens},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=68a04c5006dbbf98f7719709540c6b56}{%
+           family={Hesse},
+           familyi={H\bibinitperiod},
+           given={Christopher},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fb15a691583ec94aafe0be6e7da4878f}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Mark},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2a5f009f12a0567430729b5ace41435d}{%
+           family={Sigler},
+           familyi={S\bibinitperiod},
+           given={Eric},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e5aa3a709cbe706efba113bec9789364}{%
+           family={Litwin},
+           familyi={L\bibinitperiod},
+           given={Mateusz},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7006ca8c1ce969019b89de50fece60dd}{%
+           family={Gray},
+           familyi={G\bibinitperiod},
+           given={Scott},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=01f70651539bbd7dccc01e86ed9c78c3}{%
+           family={Chess},
+           familyi={C\bibinitperiod},
+           given={Benjamin},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1480c861b1a73e1d1de1b227e985b179}{%
+           family={Clark},
+           familyi={C\bibinitperiod},
+           given={Jack},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ca86811e7a0582a9e7cb8d33e7ab445d}{%
+           family={Berner},
+           familyi={B\bibinitperiod},
+           given={Christopher},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b51e7c5fe92844f39ce52b8a5fa5675f}{%
+           family={McCandlish},
+           familyi={M\bibinitperiod},
+           given={Sam},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a812c46caad94fc8701be37871f303ba}{%
+           family={Radford},
+           familyi={R\bibinitperiod},
+           given={Alec},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8d569d1d5b8b5a7836017a98b430f959}{%
+           family={Sutskever},
+           familyi={S\bibinitperiod},
+           given={Ilya},
+           giveni={I\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1e6adbf36ab730cd5fdadb838b4d2667}{%
+           family={Amodei},
+           familyi={A\bibinitperiod},
+           given={Dario},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0884233a667161739ddd01569813457f}
+      \strng{fullhash}{b108601e4cbc36ef53b96ac01974e069}
+      \strng{bibnamehash}{dbd18d6f60216038499284d151713060}
+      \strng{authorbibnamehash}{dbd18d6f60216038499284d151713060}
+      \strng{authornamehash}{0884233a667161739ddd01569813457f}
+      \strng{authorfullhash}{b108601e4cbc36ef53b96ac01974e069}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{month}{7}
+      \field{title}{Language Models are Few-Shot Learners}
+      \field{year}{2020}
+      \verb{urlraw}
+      \verb http://arxiv.org/abs/2005.14165
+      \endverb
+      \verb{url}
+      \verb http://arxiv.org/abs/2005.14165
+      \endverb
+    \endentry
+    \entry{Come2022}{report}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=06d9aa444e707f994d713aed8a50df42}{%
+           family={Come},
+           familyi={C\bibinitperiod},
+           given={Amarildo\bibnamedelimb Alberto\bibnamedelima Bernardo},
+           giveni={A\bibinitperiod\bibinitdelim A\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=aac68a6ed86f643bc4ed947707639329}{%
+           family={Javaid},
+           familyi={J\bibinitperiod},
+           given={Muhammad\bibnamedelima Adil},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {Jönköping University}%
+      }
+      \strng{namehash}{359269c6306870e7eb6054da136f5eae}
+      \strng{fullhash}{359269c6306870e7eb6054da136f5eae}
+      \strng{bibnamehash}{359269c6306870e7eb6054da136f5eae}
+      \strng{authorbibnamehash}{359269c6306870e7eb6054da136f5eae}
+      \strng{authornamehash}{359269c6306870e7eb6054da136f5eae}
+      \strng{authorfullhash}{359269c6306870e7eb6054da136f5eae}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Towards stress-less UX design}
+      \field{type}{techreport}
+      \field{year}{2022}
+      \field{pages}{1\bibrangedash 89}
+      \range{pages}{89}
+    \endentry
+    \entry{Educazione2024}{article}{}
+      \name{author}{9}{}{%
+        {{un=0,uniquepart=base,hash=ed828841e6e87eb147a4796b56a17c3a}{%
+           family={Educazione},
+           familyi={E\bibinitperiod},
+           given={Jurnal},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1a9ab916a0559930278566ece9168326}{%
+           family={Pendidikan},
+           familyi={P\bibinitperiod},
+           given={Jurnal},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7b1496934527122b864256d335384122}{%
+           family={Bimbingan\bibnamedelimb dan\bibnamedelima Konseling},
+           familyi={B\bibinitperiod\bibinitdelim d\bibinitperiod\bibinitdelim K\bibinitperiod},
+           given={Pembelajaran},
+           giveni={P\bibinitperiod},
+           givenun=0,
+           prefix={dan},
+           prefixi={d\bibinitperiod},
+           prefixun=0}}%
+        {{un=0,uniquepart=base,hash=b2fcf578e136eddea28272c4c065e769}{%
+           family={Hazla},
+           familyi={H\bibinitperiod},
+           given={Nadratul},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2d24cbe23582354f0bbee048d7e8d036}{%
+           family={Meilani},
+           familyi={M\bibinitperiod},
+           given={Wulan},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7df0fe83193ebb45733fef04ea6b8e9b}{%
+           family={Aprisya},
+           familyi={A\bibinitperiod},
+           given={Safa},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fc1231d4f5aac255735cd5219c4b014d}{%
+           family={Nasution},
+           familyi={N\bibinitperiod},
+           given={Mutiara\bibnamedelimb Tsaqila\bibnamedelima Shainy},
+           giveni={M\bibinitperiod\bibinitdelim T\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2460a3102d3d9d34e286e46be3e1a2db}{%
+           family={Azzahrah},
+           familyi={A\bibinitperiod},
+           given={Naeza},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=656634589bb0cec825c50ad36ff334e1}{%
+           family={Wandiana},
+           familyi={W\bibinitperiod},
+           given={Marhama\bibnamedelima Raisya},
+           giveni={M\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{2b0ab1defa8d07a1887df714aa7612c5}
+      \strng{fullhash}{e7862c9d9c53b822fbd20f2485a75d62}
+      \strng{bibnamehash}{e7862c9d9c53b822fbd20f2485a75d62}
+      \strng{authorbibnamehash}{e7862c9d9c53b822fbd20f2485a75d62}
+      \strng{authornamehash}{2b0ab1defa8d07a1887df714aa7612c5}
+      \strng{authorfullhash}{e7862c9d9c53b822fbd20f2485a75d62}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{issn}{2654-4814}
+      \field{issue}{2}
+      \field{title}{Analisis Kecemasan Karir pada Siswa dan Mahasiswa}
+      \field{volume}{12}
+      \field{year}{2024}
+      \field{pages}{115\bibrangedash 122}
+      \range{pages}{8}
+    \endentry
+    \entry{Gu2023}{article}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=394f44bae036db7c6c4986a28199ae97}{%
+           family={Gu},
+           familyi={G\bibinitperiod},
+           given={Yuxian},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d3349e5c2b2661f3b497e9f014ffcf7d}{%
+           family={Dong},
+           familyi={D\bibinitperiod},
+           given={Li},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e5bfd490d91c5d1b935092ce3132a083}{%
+           family={Wei},
+           familyi={W\bibinitperiod},
+           given={Furu},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=552270ec2b3ea15f396fdca7e87932e8}{%
+           family={Huang},
+           familyi={H\bibinitperiod},
+           given={Minlie},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e62476fb76388235da2db9a4b5b42941}
+      \strng{fullhash}{9622608e82ce5197f3e236708b44f136}
+      \strng{bibnamehash}{9622608e82ce5197f3e236708b44f136}
+      \strng{authorbibnamehash}{9622608e82ce5197f3e236708b44f136}
+      \strng{authornamehash}{e62476fb76388235da2db9a4b5b42941}
+      \strng{authorfullhash}{9622608e82ce5197f3e236708b44f136}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{month}{5}
+      \field{title}{Pre-Training to Learn in Context}
+      \field{year}{2023}
+      \verb{urlraw}
+      \verb http://arxiv.org/abs/2305.09137
+      \endverb
+      \verb{url}
+      \verb http://arxiv.org/abs/2305.09137
+      \endverb
+    \endentry
+    \entry{Hassenzahl2008}{report}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=db17d37ecdd86876546d10459c33e1a4}{%
+           family={Hassenzahl},
+           familyi={H\bibinitperiod},
+           given={Marc},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{db17d37ecdd86876546d10459c33e1a4}
+      \strng{fullhash}{db17d37ecdd86876546d10459c33e1a4}
+      \strng{bibnamehash}{db17d37ecdd86876546d10459c33e1a4}
+      \strng{authorbibnamehash}{db17d37ecdd86876546d10459c33e1a4}
+      \strng{authornamehash}{db17d37ecdd86876546d10459c33e1a4}
+      \strng{authorfullhash}{db17d37ecdd86876546d10459c33e1a4}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{User Experience (UX): Towards an experiential perspective on product quality}
+      \field{type}{techreport}
+      \field{year}{2008}
+      \field{pages}{1\bibrangedash 5}
+      \range{pages}{5}
+      \verb{doi}
+      \verb 10.1145/1512714.1512717
+      \endverb
+      \verb{urlraw}
+      \verb www.marc-hassenzahl.de
+      \endverb
+      \verb{url}
+      \verb www.marc-hassenzahl.de
+      \endverb
+      \keyw{User Experience (UX),User-Centred De-sign,hedonic quality,well-being}
+    \endentry
+    \entry{TingkatAkhirDiInstitutTeknologiDanSainsMandalaJember2024}{report}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=20dd4c0c1031764fa7aa170d162f2878}{%
+           family={Jember},
+           familyi={J\bibinitperiod},
+           given={Mahasiswa\bibnamedelimb Tingkat\bibnamedelimb Akhir\bibnamedelimb Di\bibnamedelimb Institut\bibnamedelimb Teknologi\bibnamedelimb Dan\bibnamedelimb Sains\bibnamedelima Mandala},
+           giveni={M\bibinitperiod\bibinitdelim T\bibinitperiod\bibinitdelim A\bibinitperiod\bibinitdelim D\bibinitperiod\bibinitdelim I\bibinitperiod\bibinitdelim T\bibinitperiod\bibinitdelim D\bibinitperiod\bibinitdelim S\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d93cc46d5e70046f76a7568a8e1c8dea}{%
+           family={Sari},
+           familyi={S\bibinitperiod},
+           given={Anggraeni\bibnamedelima Swastika},
+           giveni={A\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ba7fa5015c34deae75e386852aa9d64b}{%
+           family={Linsiya},
+           familyi={L\bibinitperiod},
+           given={Ria\bibnamedelima Wiyatfi},
+           giveni={R\bibinitperiod\bibinitdelim W\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{5d77972aee9299fc7b0f26b77fb71413}
+      \strng{fullhash}{5d77972aee9299fc7b0f26b77fb71413}
+      \strng{bibnamehash}{5d77972aee9299fc7b0f26b77fb71413}
+      \strng{authorbibnamehash}{5d77972aee9299fc7b0f26b77fb71413}
+      \strng{authornamehash}{5d77972aee9299fc7b0f26b77fb71413}
+      \strng{authorfullhash}{5d77972aee9299fc7b0f26b77fb71413}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issue}{1}
+      \field{journaltitle}{Jurnal Insight Fakultas Psikologi Universitas Muhammadiyah Jember |}
+      \field{title}{Hubungan Self Efficacy Dengan Future Career Anxiety Pada Mahasiswa Tingkat Akhir Di Institut Teknologi Dan Sains Mandala Jember}
+      \field{type}{techreport}
+      \field{volume}{20}
+      \field{year}{2024}
+      \field{pages}{2503\bibrangedash 0949}
+      \range{pages}{447}
+      \keyw{future career anxiety,self efficacy,students}
+    \endentry
+    \entry{Ji2024}{article}{}
+      \name{author}{13}{}{%
+        {{un=0,uniquepart=base,hash=24b318d147ffe07cf3d183806694085a}{%
+           family={Ji},
+           familyi={J\bibinitperiod},
+           given={Ziwei},
+           giveni={Z\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=30e209c0765ff028b6fcf8cab91168d6}{%
+           family={Lee},
+           familyi={L\bibinitperiod},
+           given={Nayeon},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=597ff597dc47ab99a423ad5244f36682}{%
+           family={Frieske},
+           familyi={F\bibinitperiod},
+           given={Rita},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c5c5b0c867563b0b96b0baac7fcac39c}{%
+           family={Yu},
+           familyi={Y\bibinitperiod},
+           given={Tiezheng},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0d5b93df1983207786b72b9e0149f7c7}{%
+           family={Su},
+           familyi={S\bibinitperiod},
+           given={Dan},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=86acdbbb888fb1622ad5366d9d67dc8f}{%
+           family={Xu},
+           familyi={X\bibinitperiod},
+           given={Yan},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cabf98fe93804124c62b0da032c7d50b}{%
+           family={Ishii},
+           familyi={I\bibinitperiod},
+           given={Etsuko},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b2d5be7d6640cffc93a230ad9721393e}{%
+           family={Bang},
+           familyi={B\bibinitperiod},
+           given={Yejin},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=afce940a0d91883da8ba9b2ae70c5f6f}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Delong},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a8ea213fd5bec89b24e646468ca43fa8}{%
+           family={Dai},
+           familyi={D\bibinitperiod},
+           given={Wenliang},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d053b3ccc0390c7ef71af12c3ffc22c9}{%
+           family={Chan},
+           familyi={C\bibinitperiod},
+           given={Ho\bibnamedelima Shu},
+           giveni={H\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c42ccecbd088ddce88e391c844d4bb7a}{%
+           family={Madotto},
+           familyi={M\bibinitperiod},
+           given={Andrea},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ea1e0efe4f3dcaf0a50c1119d83f7ca8}{%
+           family={Fung},
+           familyi={F\bibinitperiod},
+           given={Pascale},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{7f1de58d3d36035f2dcbf85d331900f1}
+      \strng{fullhash}{578ecb66c2acbc7525827dadd0c40c09}
+      \strng{bibnamehash}{b2df864cbc3980939a8a20a85ef8d4cc}
+      \strng{authorbibnamehash}{b2df864cbc3980939a8a20a85ef8d4cc}
+      \strng{authornamehash}{7f1de58d3d36035f2dcbf85d331900f1}
+      \strng{authorfullhash}{578ecb66c2acbc7525827dadd0c40c09}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{month}{7}
+      \field{title}{Survey of Hallucination in Natural Language Generation}
+      \field{year}{2024}
+      \verb{doi}
+      \verb 10.1145/3571730
+      \endverb
+      \verb{urlraw}
+      \verb http://arxiv.org/abs/2202.03629 http://dx.doi.org/10.1145/3571730
+      \endverb
+      \verb{url}
+      \verb http://arxiv.org/abs/2202.03629%20http://dx.doi.org/10.1145/3571730
+      \endverb
+    \endentry
+    \entry{Khan2019}{article}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=3c3871cda98e5733e6486cbe7c53db59}{%
+           family={Khan},
+           familyi={K\bibinitperiod},
+           given={Aafreen},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=504004abe0051a7c139df127c64880ac}{%
+           family={Wankhade},
+           familyi={W\bibinitperiod},
+           given={Anirudha},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2161967e6ffdeddb127613e53d6b02a5}{%
+           family={Pakhide},
+           familyi={P\bibinitperiod},
+           given={Priyanka},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9773c8bbd06e0c49413f8b6a12c9f3b2}{%
+           family={Meshram},
+           familyi={M\bibinitperiod},
+           given={Sagar},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9c76c6427dcc6742e81879a687c4d213}{%
+           family={Zunke},
+           familyi={Z\bibinitperiod},
+           given={Sonali},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{1c1d0a12bd1bb98feade8c6fa3b4f2aa}
+      \strng{fullhash}{be3f3e2d780bb416203bb6c67ee0016b}
+      \strng{bibnamehash}{be3f3e2d780bb416203bb6c67ee0016b}
+      \strng{authorbibnamehash}{be3f3e2d780bb416203bb6c67ee0016b}
+      \strng{authornamehash}{1c1d0a12bd1bb98feade8c6fa3b4f2aa}
+      \strng{authorfullhash}{be3f3e2d780bb416203bb6c67ee0016b}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{issn}{2456-3307}
+      \field{issue}{1}
+      \field{journaltitle}{International Journal of Scientific Research in Computer Science, Engineering and Information Technology}
+      \field{title}{A Review Study on Online Job Portal}
+      \field{volume}{5}
+      \field{year}{2019}
+      \field{pages}{1\bibrangedash 5}
+      \range{pages}{5}
+      \verb{doi}
+      \verb 10.32628/CSEIT195175
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.32628/
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.32628/
+      \endverb
+      \keyw{Job Portal,Knowledge Sharing,Online Recruitment,Web Portal}
+    \endentry
+    \entry{Kim2022}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=7ba7e8f9d85bce6876fa94cb4586edda}{%
+           family={Kim},
+           familyi={K\bibinitperiod},
+           given={Jeoungmi},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0a24bc5bdd1ef0566dc41ec9dada7924}{%
+           family={Oh},
+           familyi={O\bibinitperiod},
+           given={Jina},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4cabe9771c2c47584f8a6b4308720758}{%
+           family={Rajaguru},
+           familyi={R\bibinitperiod},
+           given={Vasuki},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {MDPI}%
+      }
+      \strng{namehash}{dcd36a41e0ad1b4fa10e801e5d766ed6}
+      \strng{fullhash}{dcd36a41e0ad1b4fa10e801e5d766ed6}
+      \strng{bibnamehash}{dcd36a41e0ad1b4fa10e801e5d766ed6}
+      \strng{authorbibnamehash}{dcd36a41e0ad1b4fa10e801e5d766ed6}
+      \strng{authornamehash}{dcd36a41e0ad1b4fa10e801e5d766ed6}
+      \strng{authorfullhash}{dcd36a41e0ad1b4fa10e801e5d766ed6}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{issn}{22279032}
+      \field{issue}{2}
+      \field{journaltitle}{Healthcare (Switzerland)}
+      \field{month}{2}
+      \field{title}{Job-Seeking Anxiety and Job Preparation Behavior of Undergraduate Students}
+      \field{volume}{10}
+      \field{year}{2022}
+      \verb{doi}
+      \verb 10.3390/healthcare10020288
+      \endverb
+      \keyw{Behavior,Job anxiety,Job preparation,Job search,University students}
+    \endentry
+    \entry{Kojima2023}{article}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=49c7c37ce8cebba2edfd7bcb7e704da3}{%
+           family={Kojima},
+           familyi={K\bibinitperiod},
+           given={Takeshi},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c6ad9b4948652ebe5c60d3cf11dfc28d}{%
+           family={Gu},
+           familyi={G\bibinitperiod},
+           given={Shixiang\bibnamedelima Shane},
+           giveni={S\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0cf6dd7d996abd71aa4333d97d06f823}{%
+           family={Reid},
+           familyi={R\bibinitperiod},
+           given={Machel},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=db1de55b1de9e30bc3b3b38b224040bf}{%
+           family={Matsuo},
+           familyi={M\bibinitperiod},
+           given={Yutaka},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d16f955e8459054767fe70ad54cbf3c5}{%
+           family={Iwasawa},
+           familyi={I\bibinitperiod},
+           given={Yusuke},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e83dd2159a1c1b9083bc541d859661c6}
+      \strng{fullhash}{860c6481ce1836e182e5a6739b9d90cc}
+      \strng{bibnamehash}{860c6481ce1836e182e5a6739b9d90cc}
+      \strng{authorbibnamehash}{860c6481ce1836e182e5a6739b9d90cc}
+      \strng{authornamehash}{e83dd2159a1c1b9083bc541d859661c6}
+      \strng{authorfullhash}{860c6481ce1836e182e5a6739b9d90cc}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{month}{1}
+      \field{title}{Large Language Models are Zero-Shot Reasoners}
+      \field{year}{2023}
+      \verb{urlraw}
+      \verb http://arxiv.org/abs/2205.11916
+      \endverb
+      \verb{url}
+      \verb http://arxiv.org/abs/2205.11916
+      \endverb
+    \endentry
+    \entry{Kusal2022}{article}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=a86c080f3f835c38e31d284fbf52749e}{%
+           family={Kusal},
+           familyi={K\bibinitperiod},
+           given={Sheetal},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f7bb53bc184b6b3d5f205081ec5ddb97}{%
+           family={Patil},
+           familyi={P\bibinitperiod},
+           given={Shruti},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=61625a217c0d73b11e67c186f1612def}{%
+           family={Choudrie},
+           familyi={C\bibinitperiod},
+           given={Jyoti},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=be34a381d3b31caac0e4a8150da4a303}{%
+           family={Kotecha},
+           familyi={K\bibinitperiod},
+           given={Ketan},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bc9f227e248a8b58877dbc41e1933f4f}{%
+           family={Mishra},
+           familyi={M\bibinitperiod},
+           given={Sashikala},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=504ef9be34aef151081b41093b347caa}{%
+           family={Abraham},
+           familyi={A\bibinitperiod},
+           given={Ajith},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{2}{%
+        {Institute of Electrical}%
+        {Electronics Engineers Inc.}%
+      }
+      \strng{namehash}{0fffb62a85c5c43b1fc95dbbbe90a9a5}
+      \strng{fullhash}{c22829369ecf5dd23c3fac929e512ca9}
+      \strng{bibnamehash}{c22829369ecf5dd23c3fac929e512ca9}
+      \strng{authorbibnamehash}{c22829369ecf5dd23c3fac929e512ca9}
+      \strng{authornamehash}{0fffb62a85c5c43b1fc95dbbbe90a9a5}
+      \strng{authorfullhash}{c22829369ecf5dd23c3fac929e512ca9}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{issn}{21693536}
+      \field{journaltitle}{IEEE Access}
+      \field{title}{AI-Based Conversational Agents: A Scoping Review From Technologies to Future Directions}
+      \field{volume}{10}
+      \field{year}{2022}
+      \field{pages}{92337\bibrangedash 92356}
+      \range{pages}{20}
+      \verb{doi}
+      \verb 10.1109/ACCESS.2022.3201144
+      \endverb
+      \keyw{Artificial intelligence,affective computing,emotion in human-computer interaction,emotion theory,emotional corpora,feature extraction,intelligent agents,machine learning,mood or core affect,natural language processing,semantics,sentiment analysis,syntax,text processing}
+    \endentry
+    \entry{Kwak2025}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=ec7f221e67ea81f7e8577ba73f6894b7}{%
+           family={Kwak},
+           familyi={K\bibinitperiod},
+           given={Yeunhee},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ce65a3dfb5a16eebfc0cefe164ded2fc}{%
+           family={Kim},
+           familyi={K\bibinitperiod},
+           given={Yoonjung},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c2ef62edd2244df943cf05e296df1715}{%
+           family={Chae},
+           familyi={C\bibinitperiod},
+           given={Heemin},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {BioMed Central Ltd}%
+      }
+      \strng{namehash}{7b7f68532465180d5c02f6013fcd8ea7}
+      \strng{fullhash}{7b7f68532465180d5c02f6013fcd8ea7}
+      \strng{bibnamehash}{7b7f68532465180d5c02f6013fcd8ea7}
+      \strng{authorbibnamehash}{7b7f68532465180d5c02f6013fcd8ea7}
+      \strng{authornamehash}{7b7f68532465180d5c02f6013fcd8ea7}
+      \strng{authorfullhash}{7b7f68532465180d5c02f6013fcd8ea7}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{issn}{20507283}
+      \field{issue}{1}
+      \field{journaltitle}{BMC Psychology}
+      \field{month}{12}
+      \field{title}{Job search anxiety and flourishing among university students: the serial mediating effects of social support and strengths use}
+      \field{volume}{13}
+      \field{year}{2025}
+      \verb{doi}
+      \verb 10.1186/s40359-025-02995-4
+      \endverb
+      \keyw{Flourishing,Job search anxiety,Serial mediating,Social support,Strengths use,University students}
+    \endentry
+    \entry{Norman2013}{book}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=6c785cec3b28d28af91696b6a6db5b78}{%
+           family={Norman},
+           familyi={N\bibinitperiod},
+           given={Donald\bibnamedelima A..},
+           giveni={D\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Basic Books}%
+      }
+      \strng{namehash}{6c785cec3b28d28af91696b6a6db5b78}
+      \strng{fullhash}{6c785cec3b28d28af91696b6a6db5b78}
+      \strng{bibnamehash}{6c785cec3b28d28af91696b6a6db5b78}
+      \strng{authorbibnamehash}{6c785cec3b28d28af91696b6a6db5b78}
+      \strng{authornamehash}{6c785cec3b28d28af91696b6a6db5b78}
+      \strng{authorfullhash}{6c785cec3b28d28af91696b6a6db5b78}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{9780465050659}
+      \field{title}{The design of everyday things}
+      \field{year}{2013}
+      \field{pages}{347}
+      \range{pages}{1}
+    \endentry
+    \entry{Nurramadhani2023}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=1738b5ba381ade193023dce40a88aadc}{%
+           family={Nurramadhani},
+           familyi={N\bibinitperiod},
+           given={Athifah},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d131f1c49cdfa2595879f50f13e8acf7}{%
+           family={Fatuhrahmah},
+           familyi={F\bibinitperiod},
+           given={Ufi},
+           giveni={U\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{8c652d73b474fc5b8f060cb44625bd21}
+      \strng{fullhash}{8c652d73b474fc5b8f060cb44625bd21}
+      \strng{bibnamehash}{8c652d73b474fc5b8f060cb44625bd21}
+      \strng{authorbibnamehash}{8c652d73b474fc5b8f060cb44625bd21}
+      \strng{authornamehash}{8c652d73b474fc5b8f060cb44625bd21}
+      \strng{authorfullhash}{8c652d73b474fc5b8f060cb44625bd21}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{issn}{2714-786X}
+      \field{issue}{2}
+      \field{journaltitle}{EMPATHY: Jurnal Fakultas Psikologi}
+      \field{title}{Weighing the role of self-regulation and self-concept on job search anxiety among Higher Education Graduates}
+      \field{volume}{6}
+      \field{year}{2023}
+      \field{pages}{136\bibrangedash 148}
+      \range{pages}{13}
+      \verb{doi}
+      \verb 10.26555/empathy.v4i1
+      \endverb
+      \verb{urlraw}
+      \verb http://journal.uad.ac.id/index.php/EMPATHY
+      \endverb
+      \verb{url}
+      \verb http://journal.uad.ac.id/index.php/EMPATHY
+      \endverb
+      \keyw{Higher Education Graduates,Job search anxiety,Self-concept,Self-regulation ABSTRAK}
+    \endentry
+    \entry{Parsakia2023}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c0253d58d43ef77e602d275c2b61aca2}{%
+           family={Parsakia},
+           familyi={P\bibinitperiod},
+           given={Kamdin},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{c0253d58d43ef77e602d275c2b61aca2}
+      \strng{fullhash}{c0253d58d43ef77e602d275c2b61aca2}
+      \strng{bibnamehash}{c0253d58d43ef77e602d275c2b61aca2}
+      \strng{authorbibnamehash}{c0253d58d43ef77e602d275c2b61aca2}
+      \strng{authornamehash}{c0253d58d43ef77e602d275c2b61aca2}
+      \strng{authorfullhash}{c0253d58d43ef77e602d275c2b61aca2}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{issn}{2981-2569}
+      \field{issue}{1}
+      \field{journaltitle}{Health Nexus}
+      \field{title}{The Effect of Chatbots and AI on The Self-Efficacy, Self-Esteem, Problem-Solving and Critical Thinking of Students}
+      \field{volume}{1}
+      \field{year}{2023}
+      \field{pages}{71\bibrangedash 76}
+      \range{pages}{6}
+      \keyw{AI,chatbots,critical thinking,problem-solving,self-efficacy,self-esteem}
+    \endentry
+    \entry{Pinjari2019}{article}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=32a6576da8317c55a9ea8127286c481f}{%
+           family={Pinjari},
+           familyi={P\bibinitperiod},
+           given={Mustafa},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1ddcba792d7a46ea700b32ce9952e677}{%
+           family={De},
+           familyi={D\bibinitperiod},
+           given={Nishit},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9a4fb90e48562db23f57d062c79021fe}{%
+           family={Kokne},
+           familyi={K\bibinitperiod},
+           given={Rutvij},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a52cd7cb8d434dcd58edce1fbb920683}{%
+           family={Siddiqui},
+           familyi={S\bibinitperiod},
+           given={Aamir},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=69ea7497e7774068c674a034ceac8037}{%
+           family={Chitre},
+           familyi={C\bibinitperiod},
+           given={Dnyanoba},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{816f6462ddd67688b4f4a5a83cccdba0}
+      \strng{fullhash}{b5a977076fdab3abf3b26009369d5ec7}
+      \strng{bibnamehash}{b5a977076fdab3abf3b26009369d5ec7}
+      \strng{authorbibnamehash}{b5a977076fdab3abf3b26009369d5ec7}
+      \strng{authornamehash}{816f6462ddd67688b4f4a5a83cccdba0}
+      \strng{authorfullhash}{b5a977076fdab3abf3b26009369d5ec7}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{issn}{2395-0056}
+      \field{issue}{4}
+      \field{journaltitle}{International Research Journal of Engineering and Technology (IRJET)}
+      \field{title}{ONLINE JOB PORTAL}
+      \field{volume}{6}
+      \field{year}{2019}
+      \field{pages}{1}
+      \range{pages}{1}
+      \verb{urlraw}
+      \verb www.irjet.net
+      \endverb
+      \verb{url}
+      \verb www.irjet.net
+      \endverb
+      \keyw{Admin,Job Portal,Job Seeker,Recruiter,WISDM methodology}
+    \endentry
+    \entry{Prohimi2025}{article}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=9f36bffbfa32d7a3be07f7b21db75ab8}{%
+           family={Prohimi},
+           familyi={P\bibinitperiod},
+           given={Afwan\bibnamedelimb Hariri\bibnamedelima Agus},
+           giveni={A\bibinitperiod\bibinitdelim H\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=66e3dac8fe60b42ed6788dee72992c34}{%
+           family={Syihabudhin},
+           familyi={S\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=e9aed9c9d482fcf3fe436dce7d9510c2}{%
+           family={Juariyah},
+           familyi={J\bibinitperiod},
+           given={Lohana},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1746da413ea5d7de61f50b6cff4f9bdc}{%
+           family={Gunawan},
+           familyi={G\bibinitperiod},
+           given={Ari},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9eae89cb370f58d009838b53a9f194b6}{%
+           family={Syaifruddin},
+           familyi={S\bibinitperiod},
+           given={Afis\bibnamedelima Baghiz},
+           giveni={A\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=74f9101d356aa3e302ef1c74569cbcc8}{%
+           family={Indriati},
+           familyi={I\bibinitperiod},
+           given={Nur},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ac64ad60413c16df73c6ae5056537b37}
+      \strng{fullhash}{510d17ffa2061830ce3008801823b24d}
+      \strng{bibnamehash}{510d17ffa2061830ce3008801823b24d}
+      \strng{authorbibnamehash}{510d17ffa2061830ce3008801823b24d}
+      \strng{authornamehash}{ac64ad60413c16df73c6ae5056537b37}
+      \strng{authorfullhash}{510d17ffa2061830ce3008801823b24d}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{issue}{1}
+      \field{journaltitle}{ENDLESS: International Journal of Futures Studies}
+      \field{title}{Implementation of Digital Career Guidance Through a Chatbot Based on the Smart-Method}
+      \field{volume}{8}
+      \field{year}{2025}
+      \field{pages}{122}
+      \range{pages}{1}
+      \verb{urlraw}
+      \verb http://endless-journal.com/index.php/endless
+      \endverb
+      \verb{url}
+      \verb http://endless-journal.com/index.php/endless
+      \endverb
+      \keyw{Career Planning,Chatbot,SMART-Method}
+    \endentry
+    \entry{Psikologi2015}{report}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=52768d385e75e572c9e88331290716c8}{%
+           family={Psikologi},
+           familyi={P\bibinitperiod},
+           given={Jurusan},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{52768d385e75e572c9e88331290716c8}
+      \strng{fullhash}{52768d385e75e572c9e88331290716c8}
+      \strng{bibnamehash}{52768d385e75e572c9e88331290716c8}
+      \strng{authorbibnamehash}{52768d385e75e572c9e88331290716c8}
+      \strng{authornamehash}{52768d385e75e572c9e88331290716c8}
+      \strng{authorfullhash}{52768d385e75e572c9e88331290716c8}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Hubungan antara Dukungan Sosial dengan Self Efficacy pada Mahasiswa Fakultas Ilmu Pendidikan Universitas Negeri Surabaya Angkatan Tahun}
+      \field{type}{techreport}
+      \field{year}{2015}
+    \endentry
+    \entry{Rohrer2022}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=0ed5899df14963cb381a4fd2c159dd1b}{%
+           family={Rohrer},
+           familyi={R\bibinitperiod},
+           given={Christian},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0ed5899df14963cb381a4fd2c159dd1b}
+      \strng{fullhash}{0ed5899df14963cb381a4fd2c159dd1b}
+      \strng{bibnamehash}{0ed5899df14963cb381a4fd2c159dd1b}
+      \strng{authorbibnamehash}{0ed5899df14963cb381a4fd2c159dd1b}
+      \strng{authornamehash}{0ed5899df14963cb381a4fd2c159dd1b}
+      \strng{authorfullhash}{0ed5899df14963cb381a4fd2c159dd1b}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{When to Use Which User-Experience Research Methods}
+      \field{year}{2022}
+      \verb{urlraw}
+      \verb https://www.nngroup.com/articles/which-ux-research-methods/
+      \endverb
+      \verb{url}
+      \verb https://www.nngroup.com/articles/which-ux-research-methods/
+      \endverb
+    \endentry
+    \entry{MayangSari2024}{report}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=26542d338c8ba4c0d203afef6b24ea4a}{%
+           family={Sari},
+           familyi={S\bibinitperiod},
+           given={Kesi\bibnamedelima Mayang},
+           giveni={K\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{26542d338c8ba4c0d203afef6b24ea4a}
+      \strng{fullhash}{26542d338c8ba4c0d203afef6b24ea4a}
+      \strng{bibnamehash}{26542d338c8ba4c0d203afef6b24ea4a}
+      \strng{authorbibnamehash}{26542d338c8ba4c0d203afef6b24ea4a}
+      \strng{authornamehash}{26542d338c8ba4c0d203afef6b24ea4a}
+      \strng{authorfullhash}{26542d338c8ba4c0d203afef6b24ea4a}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issue}{1}
+      \field{journaltitle}{Journal on Islamic Education}
+      \field{title}{PENGARUH SELF EFFICACY, DUKUNGAN SOSIAL, DAN MOTIVASI BERPRESTASI TERHADAP PRESTASI BELAJAR SISWA}
+      \field{type}{techreport}
+      \field{volume}{8}
+      \field{year}{2024}
+      \field{pages}{1\bibrangedash 16}
+      \range{pages}{16}
+      \verb{urlraw}
+      \verb http://studentjournal.umpo.ac.id/index.php/tarbawi
+      \endverb
+      \verb{url}
+      \verb http://studentjournal.umpo.ac.id/index.php/tarbawi
+      \endverb
+      \keyw{Achievement Motivation,Self Efficacy,Social Support,Student Learning Achievement}
+    \endentry
+    \entry{Sinamarta2023}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=d21495b425100d41510b745a5d59e6dd}{%
+           family={Sinamarta},
+           familyi={S\bibinitperiod},
+           given={Nenny\bibnamedelimb Ika\bibnamedelima Putri},
+           giveni={N\bibinitperiod\bibinitdelim I\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=77e754c3fd74ab8684c4f7a7f3d3f9db}{%
+           family={Aritonang},
+           familyi={A\bibinitperiod},
+           given={Nancy\bibnamedelimb Naomi\bibnamedelima GP},
+           giveni={N\bibinitperiod\bibinitdelim N\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7acefb8dae9147b728ae4f0c162e3028}{%
+           family={Uyun},
+           familyi={U\bibinitperiod},
+           given={Muhamad},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{cbac568fa55c203fdbe53ab1a4be9857}
+      \strng{fullhash}{cbac568fa55c203fdbe53ab1a4be9857}
+      \strng{bibnamehash}{cbac568fa55c203fdbe53ab1a4be9857}
+      \strng{authorbibnamehash}{cbac568fa55c203fdbe53ab1a4be9857}
+      \strng{authornamehash}{cbac568fa55c203fdbe53ab1a4be9857}
+      \strng{authorfullhash}{cbac568fa55c203fdbe53ab1a4be9857}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{issn}{2477-2674}
+      \field{issue}{2}
+      \field{journaltitle}{Jurnal Imiah Psikologi}
+      \field{title}{College Students' Anxiety in Facing the World of Work in terms of Self-Efficacy and Gender}
+      \field{volume}{11}
+      \field{year}{2023}
+      \field{pages}{195\bibrangedash 203}
+      \range{pages}{9}
+      \verb{doi}
+      \verb 10.30872/psikoborneo.v11i2
+      \endverb
+      \verb{urlraw}
+      \verb http://dx.doi.org/10.30872/psikoborneo.v11i2.11339
+      \endverb
+      \verb{url}
+      \verb http://dx.doi.org/10.30872/psikoborneo.v11i2.11339
+      \endverb
+      \keyw{Anxiety,Keyword,Self-Efficacy,Students}
+    \endentry
+    \entry{Sulhah2023}{article}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=523199cd52a9bc601134f3253058d2c5}{%
+           family={Sulhah},
+           familyi={S\bibinitperiod},
+           given={Siti},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a55273bf7aecc8abcebe41685ee3dfe9}{%
+           family={Zahro¹},
+           familyi={Z\bibinitperiod},
+           given={Husniyatul},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=effafd4e6d167f7df23dcdec375fda88}{%
+           family={Ratnaningtyas²},
+           familyi={R\bibinitperiod},
+           given={Aisyah},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=71db830d7647abb267559b6d96a8a116}{%
+           family={Prastyani},
+           familyi={P\bibinitperiod},
+           given={Desy},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{7f00c2dcd17a87f4672bcabbd0c98249}
+      \strng{fullhash}{302e479a5b4770a2abfabc085e1ed178}
+      \strng{bibnamehash}{302e479a5b4770a2abfabc085e1ed178}
+      \strng{authorbibnamehash}{302e479a5b4770a2abfabc085e1ed178}
+      \strng{authornamehash}{7f00c2dcd17a87f4672bcabbd0c98249}
+      \strng{authorfullhash}{302e479a5b4770a2abfabc085e1ed178}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{issn}{2528-3227}
+      \field{issue}{9}
+      \field{journaltitle}{Jalan Arjuna Utara}
+      \field{title}{PERAN KEPERCAYAAN DIRI UNTUK MENGATASI KECEMASAN PARA FRESH GRADUATE DI BANTEN DALAM MENGHADAPI PERSAINGAN KERJA}
+      \field{volume}{21}
+      \field{year}{2023}
+      \keyw{Anxiety,Fresh Graduate,Job Competition,Self-confidence}
+    \endentry
+    \entry{Wei2023}{article}{}
+      \name{author}{9}{}{%
+        {{un=0,uniquepart=base,hash=61331a11b490f3d927555985facd25b3}{%
+           family={Wei},
+           familyi={W\bibinitperiod},
+           given={Jason},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=27d22d8f05f44b47f7dcfe9b7fb85584}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Xuezhi},
+           giveni={X\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fc76f5fb256da4d423554f8e629b4321}{%
+           family={Schuurmans},
+           familyi={S\bibinitperiod},
+           given={Dale},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3fd5b56bfa48546f2caae7b4aa56a29f}{%
+           family={Bosma},
+           familyi={B\bibinitperiod},
+           given={Maarten},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a096e9107f0463212211c4510c6fa470}{%
+           family={Ichter},
+           familyi={I\bibinitperiod},
+           given={Brian},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=61e00ed0c44b8bddb9077a74a4ac1167}{%
+           family={Xia},
+           familyi={X\bibinitperiod},
+           given={Fei},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4c62c73d10bbf27f93c07774d30f647c}{%
+           family={Chi},
+           familyi={C\bibinitperiod},
+           given={Ed},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=841a83a4bb5e622d6e1bde4818879016}{%
+           family={Le},
+           familyi={L\bibinitperiod},
+           given={Quoc},
+           giveni={Q\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=797f9a226fd7356db5edc6feba1a0e87}{%
+           family={Zhou},
+           familyi={Z\bibinitperiod},
+           given={Denny},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{7e5e566ee8f47df717196e96221e7705}
+      \strng{fullhash}{3f24890ded09deea1c8fd996843d5e2e}
+      \strng{bibnamehash}{3f24890ded09deea1c8fd996843d5e2e}
+      \strng{authorbibnamehash}{3f24890ded09deea1c8fd996843d5e2e}
+      \strng{authornamehash}{7e5e566ee8f47df717196e96221e7705}
+      \strng{authorfullhash}{3f24890ded09deea1c8fd996843d5e2e}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{month}{1}
+      \field{title}{Chain-of-Thought Prompting Elicits Reasoning in Large Language Models}
+      \field{year}{2023}
+      \verb{urlraw}
+      \verb http://arxiv.org/abs/2201.11903
+      \endverb
+      \verb{url}
+      \verb http://arxiv.org/abs/2201.11903
+      \endverb
+    \endentry
+    \entry{Zhou2023}{article}{}
+      \name{author}{7}{}{%
+        {{un=0,uniquepart=base,hash=099f982686892a08a6db04b390ce3be5}{%
+           family={Zhou},
+           familyi={Z\bibinitperiod},
+           given={Yongchao},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0d8e7bcebeccbcfba091ddd9e4531a30}{%
+           family={Muresanu},
+           familyi={M\bibinitperiod},
+           given={Andrei\bibnamedelima Ioan},
+           giveni={A\bibinitperiod\bibinitdelim I\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c794e00418193d8f660ded693e347726}{%
+           family={Han},
+           familyi={H\bibinitperiod},
+           given={Ziwen},
+           giveni={Z\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a55354afdc74a598db2bc1800a0474e7}{%
+           family={Paster},
+           familyi={P\bibinitperiod},
+           given={Keiran},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ce3c9b243817aea2c3bd5d47cad6c595}{%
+           family={Pitis},
+           familyi={P\bibinitperiod},
+           given={Silviu},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c552ac54562b5a487ad836fb9c254c94}{%
+           family={Chan},
+           familyi={C\bibinitperiod},
+           given={Harris},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8aa66e8231cc2fdbe67aa4f18ca970c6}{%
+           family={Ba},
+           familyi={B\bibinitperiod},
+           given={Jimmy},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0894df0bfeb65fefe7e622c7ba96d2ec}
+      \strng{fullhash}{634805388b76664d4c6f0eec48134539}
+      \strng{bibnamehash}{634805388b76664d4c6f0eec48134539}
+      \strng{authorbibnamehash}{634805388b76664d4c6f0eec48134539}
+      \strng{authornamehash}{0894df0bfeb65fefe7e622c7ba96d2ec}
+      \strng{authorfullhash}{634805388b76664d4c6f0eec48134539}
+      \field{sortinit}{Z}
+      \field{sortinithash}{96892c0b0a36bb8557c40c49813d48b3}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{month}{3}
+      \field{title}{Large Language Models Are Human-Level Prompt Engineers}
+      \field{year}{2023}
+      \verb{urlraw}
+      \verb http://arxiv.org/abs/2211.01910
+      \endverb
+      \verb{url}
+      \verb http://arxiv.org/abs/2211.01910
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

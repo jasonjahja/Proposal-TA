@@ -1,0 +1,263 @@
+% ==========================================
+% BAB V RENCANA SELANJUTNYA
+% ==========================================
+\chapter{RENCANA SELANJUTNYA}
+\label{chap:rencana-selanjutnya}
+Setelah rancangan konseptual sistem disusun, tahap berikutnya adalah menyiapkan langkah-langkah untuk mewujudkan konsep tersebut dalam bentuk prototipe yang dapat diuji oleh pengguna. Bab ini menjelaskan rencana implementasi, strategi pengujian awal, serta antisipasi risiko selama pengembangan, sehingga proses transisi dari desain ke artefak interaktif dapat berlangsung lebih terstruktur dan dapat dipertanggungjawabkan.
+
+\section{Rencana Implementasi Prototipe}
+Bagian ini menjelaskan bagaimana rancangan interaksi diimplementasikan dalam bentuk prototipe yang dapat berfungsi secara dasar. Fokus utama berada pada fitur inti yang dibutuhkan untuk mendemonstrasikan nilai desain percakapan, bukan pada pembangunan sistem lengkap seperti \textit{job portal}.
+
+\subsection{Tujuan Implementasi}
+Implementasi prototipe bertujuan menghasilkan versi awal sistem pendamping eksplorasi karier berbasis AI yang mampu memvisualisasikan konsep percakapan dan alur interaksi yang telah dirancang. Prototipe ini digunakan sebagai sarana validasi desain, untuk melihat apakah struktur percakapan, adaptasi konteks, dan alur pendampingan dapat berjalan sesuai kebutuhan pengguna ketika diuji dalam skenario nyata.
+
+\subsection{Lingkup Prototipe}
+Lingkup prototipe difokuskan pada fitur-fitur minimum yang dapat menggambarkan nilai utama solusi, yaitu desain interaksi AI. Ruang lingkup mencakup:
+
+\begin{enumerate}
+\item Antarmuka percakapan dasar berbasis teks.
+\item Alur percakapan terstruktur mengikuti kerangka eksplorasi karier (mis. GROW).
+\item Pemrosesan konteks sederhana untuk mengenali tujuan dan tahap percakapan.
+\item Respons AI berbasis \textit{prompt engineering} untuk memberikan klarifikasi dan arahan.
+\item Skenario percakapan inti yang mencakup eksplorasi minat, klarifikasi persyaratan pekerjaan, pemetaan kekuatan, dan penentuan langkah lanjutan.
+\item Penyimpanan konteks ringan selama sesi percakapan.
+\end{enumerate}
+
+Lingkup ini memastikan prototipe tetap fokus pada aspek interaksi dan dapat diuji tanpa memerlukan pembangunan sistem \textit{job portal} penuh.
+
+\subsection{\textit{Tools} dan Platform}
+Pengembangan prototipe dilakukan menggunakan Figma sebagai platform utama, karena mendukung penyusunan antarmuka dan simulasi percakapan secara visual. Untuk mengevaluasi kualitas prompt dan perilaku respons AI, lingkungan seperti OpenAI Playground digunakan secara terbatas untuk memastikan rancangan percakapan sesuai prinsip \textit{Human–AI Interaction}. Dokumentasi proses, iterasi desain, dan keputusan perbaikan dilakukan melalui platform kolaboratif seperti Google Docs.
+
+\subsection{Rencana Pengembangan}
+Rencana pengembangan disusun untuk memastikan proses perancangan dan pembuatan prototipe berjalan sistematis, mulai dari analisis kebutuhan hingga evaluasi desain. Seluruh tahapan divisualisasikan dalam \textit{Gantt Chart} yang ditampilkan pada Gambar V.1 hingga Gambar V.3, sehingga progres dapat dipantau dan dievaluasi secara terstruktur selama proses penelitian berlangsung.
+
+\begin{figure}[H]
+	\centering
+  \captionsetup{justification=centering}
+    	\includegraphics[width=1\textwidth]{image/timeline-1.png}
+	\caption{Linimasa pengerjaan pada bulan September s.d. Desember 2025}
+	\label{gambar:timeline-1.png}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+  \captionsetup{justification=centering}
+    	\includegraphics[width=1\textwidth]{image/timeline-2.png}
+	\caption{Linimasa pengerjaan pada bulan Desember 2025 s.d. Maret 2026}
+	\label{gambar:timeline-2.png}
+\end{figure}
+
+\begin{figure}[H]
+	\centering
+  \captionsetup{justification=centering}
+    	\includegraphics[width=1\textwidth]{image/timeline-3.png}
+	\caption{Linimasa pengerjaan pada bulan Maret s.d. Juni 2025}
+	\label{gambar:timeline-3.png}
+\end{figure}
+
+\section{Desain Pengujian dan Evaluasi}
+Bagian ini menjelaskan pendekatan yang digunakan untuk menilai efektivitas prototipe bimbingan karier berbasis AI, khususnya dari aspek interaksi pengguna. Pengujian difokuskan pada bagaimana pengguna berinteraksi dengan sistem, bagaimana sistem mendukung proses eksplorasi karier, serta bagaimana kualitas dialog memengaruhi pemahaman dan keputusan pengguna. Pendekatan evaluasi yang digunakan bersifat terstruktur dan mengombinasikan metode kuantitatif dan kualitatif untuk mendapatkan gambaran menyeluruh mengenai pengalaman pengguna.
+
+\subsection{Tujuan Pengujian}
+Pengujian dilakukan untuk menilai sejauh mana prototipe memenuhi kebutuhan pengguna dan mendukung proses eksplorasi karier secara efektif. Secara khusus, pengujian bertujuan untuk:
+
+\begin{enumerate}
+\item Menilai kemudahan penggunaan antarmuka percakapan (usability),
+\item Mengevaluasi kualitas dialog dan kejelasan penjelasan yang diberikan AI,
+\item Memeriksa relevansi dan alur percakapan terhadap konteks karier yang dibawa pengguna,
+\item Mmengidentifikasi aspek desain yang memerlukan perbaikan sebelum tahap pengembangan lanjutan.
+\end{enumerate}
+
+\subsection{Metode dan Instrumen Pengujian}
+Pengujian prototipe dilakukan menggunakan kombinasi tiga metode inti yang dipilih karena paling relevan untuk menilai kualitas interaksi pada sistem percakapan bimbingan karier. Metode pertama adalah \textit{usability testing} berbasis tugas, di mana peserta diminta menjalankan beberapa skenario eksplorasi karier menggunakan prototipe. Selama proses ini diamati bagaimana pengguna mengikuti alur percakapan, bagaimana mereka memaknai respons AI, serta hambatan yang muncul saat menyelesaikan tugas. Pendekatan \textit{think-aloud} digunakan untuk menangkap proses berpikir pengguna secara langsung, sementara tingkat keberhasilan tugas dan persepsi kemudahan diukur melalui \textit{Single Ease Question (SEQ)}. Metode ini memberikan gambaran objektif mengenai sejauh mana struktur dialog, tampilan antarmuka, dan alur percakapan mendukung penggunaan yang efektif.
+
+Setelah menyelesaikan tugas, peserta diminta menilai pengalaman mereka menggunakan UEQ-S sebagai instrumen evaluasi pengalaman pengguna. Kuesioner ini digunakan untuk mengukur persepsi terhadap aspek pragmatis seperti efisiensi dan kejelasan, serta aspek hedonis seperti kenyamanan dan daya tarik. Karena sistem yang diuji adalah prototipe percakapan, peserta juga memberikan respons terhadap beberapa pertanyaan reflektif mengenai naturalness percakapan, relevansi jawaban AI, dan kesesuaian perilaku sistem dengan prinsip \textit{Human–AI Interaction}. Kombinasi instrumen ini membantu menilai sejauh mana interaksi yang terjadi terasa mendukung, intuitif, dan sesuai dengan kebutuhan eksplorasi karier pengguna.
+
+Untuk memperoleh pemahaman yang lebih mendalam, pengujian ditutup dengan wawancara semi-terstruktur. Wawancara ini menggali aspek-aspek yang tidak terekam melalui observasi atau kuesioner, seperti bagian dialog yang dianggap paling membantu, area yang masih membingungkan, persepsi terhadap gaya komunikasi AI, serta pengaruh interaksi terhadap rasa percaya diri pengguna dalam menavigasi proses pencarian kerja. Karena desain percakapan berkaitan erat dengan faktor emosional dan kognitif, wawancara menjadi komponen penting untuk memahami bagaimana prototipe berfungsi dari perspektif pengalaman pribadi pengguna.
+
+\subsection{Rencana Validasi}
+Rencana validasi disusun untuk memastikan bahwa hasil pengujian memberikan gambaran yang akurat, konsisten, dan dapat dipertanggungjawabkan mengenai kualitas desain prototipe. Validasi dilakukan melalui triangulasi data, yaitu dengan mengaitkan temuan dari observasi \textit{usability testing}, metrik kuantitatif dari SEQ dan UEQ-S, serta \textit{insight} kualitatif dari wawancara. Pendekatan ini memastikan bahwa evaluasi tidak hanya bergantung pada satu sumber data, melainkan mencerminkan keseluruhan pengalaman pengguna. Selain itu, hasil pengujian dibandingkan dengan prinsip \textit{Human–AI Interaction} dan teori desain percakapan untuk memverifikasi apakah perilaku sistem sudah selaras dengan kaidah interaksi yang baik, seperti kejelasan, konsistensi, dan kemampuan beradaptasi terhadap konteks pengguna. Proses validasi ini kemudian diakhiri dengan tahap \textit{refinement} iteratif, yaitu perbaikan desain berdasarkan temuan yang paling signifikan. Melalui perbaikan bertahap ini, prototipe dapat berkembang menjadi sistem yang lebih stabil, intuitif, dan efektif sebelum memasuki tahap pengembangan lanjutan.
+
+\section{Analisis Risiko dan Mitigasi}
+Subbab ini memuat identifikasi berbagai risiko yang dapat muncul selama proses pengembangan maupun implementasi sistem, sekaligus strategi mitigasi yang disiapkan untuk meminimalkan dampaknya. Analisis ini bertujuan memastikan bahwa kualitas rancangan interaksi tetap terjaga, alur penggunaan berjalan konsisten, serta seluruh aspek teknis, operasional, dan pengalaman pengguna dapat dikendalikan secara proaktif.
+
+\subsection{Identifikasi Risiko}
+Risiko yang mungkin muncul dalam proses perancangan dan implementasi prototipe sistem bimbingan karier berbasis AI dapat berasal dari aspek teknis, desain interaksi, hingga keterlibatan pengguna. Tabel berikut merangkum risiko-risiko utama yang diantisipasi beserta tingkat dampak, probabilitas, dan perhitungan skor risiko.
+
+
+
+*Tingkat risiko (Rendah 0-35, sedang 36-65, Tinggi 66-100)
+
+\subsection{Strategi Mitigasi}
+Tabel berikut merinci strategi mitigasi untuk setiap risiko guna memastikan proses perancangan, implementasi, dan pengujian tetap berjalan efektif. 
+
+
+
+Dengan strategi mitigasi risiko yang baik, diharapkan potensi risiko dapat diminimalkan sehingga implementasi dan pengujian platform dapat berjalan sesuai rencana. Langkah mitigasi yang disusun tidak hanya bertujuan untuk mengurangi kemungkinan terjadinya risiko, tetapi juga untuk memastikan keberlanjutan pengembangan secara keseluruhan. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+% Setelah rancangan konseptual sistem disusun, tahap berikutnya adalah menyiapkan langkah-langkah yang diperlukan agar konsep tersebut dapat diwujudkan dalam bentuk prototipe yang berfungsi. Bab ini menggambarkan arah kerja yang akan ditempuh, mulai dari perencanaan implementasi, strategi pengujian, hingga antisipasi risiko selama proses pengembangan. Dengan perencanaan yang jelas, proses transisi dari desain ke artefak yang dapat diuji akan berjalan lebih terstruktur dan memungkinkan hasil yang lebih dapat dipertanggungjawabkan.
+
+% \section{Rencana Implementasi Prototipe}
+% Bagian ini akan menjelaskan bagaimana rancangan sistem akan diterjemahkan menjadi prototipe yang dapat berinteraksi dengan pengguna. Penjelasan berfokus pada ruang lingkup fitur awal yang akan dikembangkan, teknologi yang digunakan, serta tahapan kerja yang dirancang agar proses pengembangan berjalan bertahap dan terukur. Dengan demikian, implementasi prototipe dapat mendukung tujuan utama penelitian, yaitu menghasilkan pengalaman interaksi AI yang efektif dan bermakna bagi pengguna.
+
+% \subsection{Tujuan Implementasi}
+% Implementasi prototipe bertujuan menghasilkan versi awal sistem bimbingan karier berbasis AI yang dapat menunjukkan cara kerja desain interaksi yang telah dirancang. Prototipe ini difokuskan untuk memvalidasi konsep percakapan, alur interaksi, serta kemampuan adaptasi sistem terhadap kebutuhan pengguna. Diharapkan dengan dikembangkannya prototipe, proses evaluasi dapat dilakukan berdasarkan pengalaman nyata pengguna, bukan hanya asumsi desain.
+
+% \subsection{Lingkup Prototipe}
+% Lingkup pengembangan prototipe mencakup fitur inti yang diperlukan untuk mendemonstrasikan nilai utama sistem, tanpa membangun seluruh fungsi \textit{job portal} atau sistem karier yang kompleks. Ruang lingkupnya mencakup:
+% % \begin{enumerate}
+% % \item Antarmuka percakapan dasar, tempat pengguna dapat berdialog dengan AI dalam format teks.
+% % \item Alur percakapan terstruktur berdasarkan kerangka eksplorasi karier (misalnya dengan framework GROW: Goal, Reality, Options, Will).
+% % \item Pemrosesan konteks sederhana, seperti mengenali tujuan pengguna, minat awal, dan tahap percakapan.
+% % \item Respons AI yang dirancang melalui prompt engineering, termasuk pertanyaan reflektif, klarifikasi, dan saran awal.
+% % \item Beberapa skenario percakapan inti, seperti eksplorasi minat, pemetaan kekuatan, dan penentuan langkah lanjutan.
+% % \item Penyimpanan riwayat interaksi minimal, hanya sebatas untuk mempertahankan konteks percakapan selama sesi.
+% % \end{enumerate}
+% Lingkup ini memastikan prototipe tetap fokus pada aspek yang menjadi kontribusi utama penelitian, yaitu desain interaksi AI yang adaptif, sehingga dapat diuji secara efektif tanpa terbebani elemen yang tidak krusial di tahap awal.
+
+% \subsection{\textit{Tools} dan Platform}
+% Pengembangan prototipe dalam penelitian ini dilakukan menggunakan seperangkat alat yang mendukung proses eksplorasi interaksi dan penyusunan percakapan tanpa melakukan implementasi teknis berskala penuh. Figma digunakan sebagai platform utama untuk merancang antarmuka dan membangun prototipe interaktif, karena memungkinkan pembuatan skenario percakapan dan simulasi alur dialog secara visual.
+
+% Untuk eksperimen terhadap kualitas prompt dan perilaku respons AI, lingkungan pengujian seperti OpenAI Playground digunakan secara terbatas untuk memastikan desain prompt sesuai dengan prinsip Human–AI Interaction, bukan untuk membangun sistem. Tools ini membantu mengevaluasi gaya komunikasi AI, tingkat adaptivitas, dan kesesuaian respons sebelum diintegrasikan ke dalam prototipe visual.
+
+% Selain itu, pencatatan iterasi desain, keputusan, dan perubahan dilakukan melalui platform dokumentasi ringan seperti Google Docs. Dengan kombinasi alat yang sederhana ini, proses pengembangan tetap fokus pada tujuan utama penelitian, yaitu menghasilkan rancangan interaksi AI yang efektif dan bukan implementasi teknis sistem penuh.
+
+% \subsection{Rencana Pengembangan}
+% Rencana pengembangan merupakan salah satu elemen penting dalam memastikan setiap tahapan perancangan dan pengembangan desain interaksi AI untuk bimbingan karier personal dapat berjalan terstruktur dan sesuai jadwal. Setiap fase dalam linimasa disusun secara sistematis untuk mencakup keseluruhan proses penelitian dan pengembangan, mulai dari analisis kebutuhan, perancangan model interaksi, pembuatan prototipe, hingga tahap evaluasi dan penyusunan laporan akhir. Linimasa pengerjaan divisualisasikan dalam bentuk Gantt Chart dan dapat dilihat pada Gambar V.1 hingga Gambar V.3.
+
+% \begin{figure}[H]
+% 	\centering
+%   \captionsetup{justification=centering}
+%     	\includegraphics[width=1\textwidth]{image/timeline-1.png}
+% 	\caption{Linimasa pengerjaan pada bulan September s.d. Desember 2025}
+% 	\label{gambar:timeline-1.png}
+% \end{figure}
+
+% \begin{figure}[H]
+% 	\centering
+%   \captionsetup{justification=centering}
+%     	\includegraphics[width=1\textwidth]{image/timeline-2.png}
+% 	\caption{Linimasa pengerjaan pada bulan Desember 2025 s.d. Maret 2026}
+% 	\label{gambar:timeline-2.png}
+% \end{figure}
+
+% \begin{figure}[H]
+% 	\centering
+%   \captionsetup{justification=centering}
+%     	\includegraphics[width=1\textwidth]{image/timeline-3.png}
+% 	\caption{Linimasa pengerjaan pada bulan Maret s.d. Juni 2025}
+% 	\label{gambar:timeline-3.png}
+% \end{figure}
+
+% \section{Desain Pengujian dan Evaluasi}
+% Bagian ini menjelaskan pendekatan yang digunakan untuk menilai efektivitas prototipe bimbingan karier berbasis AI, khususnya dari aspek interaksi pengguna. Pengujian difokuskan pada bagaimana pengguna berinteraksi dengan sistem, bagaimana sistem mendukung proses eksplorasi karier, serta bagaimana kualitas dialog memengaruhi pemahaman dan keputusan pengguna. Pendekatan evaluasi yang digunakan bersifat terstruktur dan mengombinasikan metode kuantitatif dan kualitatif untuk mendapatkan gambaran menyeluruh mengenai pengalaman pengguna.
+
+% \subsection{Tujuan Pengujian}
+% Pengujian bertujuan untuk mengukur sejauh mana prototipe memenuhi kebutuhan pengguna dan mendukung proses eksplorasi karier secara efektif. Secara khusus, pengujian ditujukan untuk:
+% % \begin{enumerate}
+% % \item Menilai kemudahan penggunaan antarmuka (usability)
+% % \item Mengevaluasi kualitas percakapan yang dihasilkan AI
+% % \item Memastikan relevansi dan alur percakapan terhadap konteks karier pengguna
+% % \item Mengidentifikasi aspek desain yang masih memerlukan perbaikan sebelum menuju tahap pengembangan lanjutan.
+% % \end{enumerate}
+
+% \subsection{Metode dan Instrumen Pengujian}
+% Pengujian dirancang menggunakan kombinasi metode kualitatif dan kuantitatif untuk mendapatkan pemahaman mendalam terhadap kualitas interaksi yang ditawarkan prototipe.
+% % \begin{enumerate}
+% % \item Usability Testing (Task-Based Testing)
+
+% % Peserta diminta menyelesaikan beberapa skenario eksplorasi karier, seperti memulai percakapan, menjelaskan tujuan, melihat rekomendasi, dan memahami langkah pengembangan diri. Selama pengujian, diamati beberapa aspek seperti kemudahan mengikuti alur percakapan, waktu penyelesaian task, serta titik hambatan atau kebingungan dengan instrumen:
+
+% % \begin{enumerate} [a.]
+% % \item Observasi langsung dan think-aloud
+% % \item Task success rate
+% % \item Single Ease Question (SEQ) setelah setiap task
+% % \end{enumerate}
+
+% % \item Evaluasi Pengalaman Pengguna
+
+% Setelah seluruh skenario dijalankan, peserta mengisi:
+
+% % \begin{enumerate} [a.]
+% % \item System Usability Scale (SUS) untuk mengukur usability secara umum
+% % \item User Experience Questionnaire (UEQ-S) untuk menilai aspek estetika, kenyamanan, dan nilai kegunaan
+% % \item Pertanyaan reflektif terkait prinsip HAI, khususnya persepsi naturalness, empati AI, dan relevansi rekomendasi
+% % \end{enumerate}
+
+% % \item Wawancara Singkat (Semi-Structured Interview)
+
+% Digunakan untuk menggali pengalaman subjektif yang tidak terekam dalam metrik kuantitatif, seperti:
+
+% % \begin{enumerate} [a.]
+% % \item Bagian dialog yang terasa membantu / membingungkan
+% % \item Persepsi terhadap persona AI
+% % \item Ekspektasi pengguna terhadap interaksi bimbingan karier
+% % \end{enumerate}
+
+% \subsection{Rencana Validasi}
+% Validasi dilakukan untuk memastikan bahwa hasil pengujian mencerminkan kualitas desain secara akurat dan dapat dipertanggungjawabkan.
+% % \begin{enumerate}
+% % \item Triangulasi Data -- Menggabungkan temuan dari pengamatan task, metrik kuantitatif (SEQ, SUS, UEQ), dan wawancara untuk memperoleh gambaran menyeluruh.
+% % \item Perbandingan dengan Heuristic HAI dan UX Principles -- Hasil temuan diverifikasi dengan prinsip Human–AI Interaction dan kaidah desain interaksi untuk memastikan bahwa rekomendasi perbaikan konsisten dengan teori.
+% % \item Iterative Refinement -- Hasil validasi menjadi dasar penyusunan revisi desain prototipe pada tahap berikutnya, sehingga prototipe yang dihasilkan lebih matang dan siap diuji ulang jika diperlukan.
+% % \end{enumerate}
+
+% \section{Analisis Risiko dan Mitigasi}
+% Subbab ini memuat identifikasi berbagai risiko yang dapat muncul selama proses pengembangan maupun implementasi sistem, sekaligus strategi mitigasi yang disiapkan untuk meminimalkan dampaknya. Analisis ini bertujuan memastikan bahwa kualitas rancangan interaksi tetap terjaga, alur penggunaan berjalan konsisten, serta seluruh aspek teknis, operasional, dan pengalaman pengguna dapat dikendalikan secara proaktif.
+
+% \subsection{Identifkasi Risiko}
+% Risiko yang mungkin muncul dalam proses perancangan dan implementasi prototipe sistem bimbingan karier berbasis AI dapat berasal dari aspek teknis, desain interaksi, hingga keterlibatan pengguna. Tabel berikut merangkum risiko-risiko utama yang diantisipasi beserta tingkat dampak, probabilitas, dan perhitungan skor risiko.
+
+% \input{tabel/risiko.tex}
+
+% \subsection{Strategi Mitigasi}
+% Tabel berikut merinci strategi mitigasi untuk setiap risiko guna memastikan proses perancangan, implementasi, dan pengujian tetap berjalan efektif. 
+
+% \input{tabel/mitigasi.tex}
+
+% Dengan strategi mitigasi risiko yang baik, diharapkan potensi risiko dapat diminimalkan sehingga implementasi dan pengujian platform dapat berjalan sesuai rencana. Langkah mitigasi yang disusun tidak hanya bertujuan untuk mengurangi kemungkinan terjadinya risiko, tetapi juga untuk memastikan keberlanjutan pengembangan secara keseluruhan. 

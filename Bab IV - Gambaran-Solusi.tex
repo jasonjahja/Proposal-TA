@@ -1,0 +1,76 @@
+% ==========================================
+% BAB IV DESAIN KONSEP SOLUSI
+% ==========================================
+\chapter{GAMBARAN SOLUSI}
+\label{chap:gambaran-solusi}
+
+\section{Analisis Pemilihan Solusi}
+Bagian ini bertujuan mengevaluasi beberapa alternatif solusi yang dikembangkan berdasarkan kebutuhan pengguna pada Bab III. Setiap alternatif dinilai berdasarkan sejauh mana ia memenuhi kebutuhan fungsional dan mendukung pengalaman pengguna, sehingga dapat ditentukan pendekatan desain yang paling sesuai untuk membantu pencari kerja muda dalam proses eksplorasi karier.
+
+\subsection{Alternatif Solusi}
+Berdasarkan kebutuhan fungsional yang telah dirumuskan pada Bab III, beberapa alternatif solusi dikembangkan untuk menjawab hambatan utama yang dialami pengguna selama proses eksplorasi karier. Alternatif-alternatif ini mewakili pendekatan interaksi yang berbeda dalam memberikan dukungan kognitif dan emosional, serta dapat dievaluasi berdasarkan sejauh mana masing-masing alternatif memenuhi kebutuhan fungsional yang telah ditetapkan. Berikut adalah alternatif solusi nya:
+
+\subsubsection{Alternatif 1 — \textit{Matching Insight Engine}}
+Alternatif ini menyediakan sistem yang menghasilkan \textit{insight} mengenai tingkat kecocokan pengguna terhadap suatu posisi pekerjaan berdasarkan profil, pengalaman, dan keterampilan yang diinput. Sistem memberikan informasi mengenai kekuatan pengguna, \textit{gap} keterampilan, serta relevansi kompetensi terhadap persyaratan pekerjaan. Dengan demikian, alternatif ini berkontribusi pada pemenuhan kebutuhan fungsional terkait pemahaman kecocokan diri (K2) dan peningkatan kepercayaan diri (K5). Selain itu, penjelasan mengenai relevansi kompetensi turut membantu proses penyederhanaan persyaratan pekerjaan (K1). Namun, pendekatan ini tidak mencakup pendampingan proses secara bertahap (K3) maupun klarifikasi interpretatif secara \textit{real-time} terhadap deskripsi pekerjaan (K4).
+
+\subsubsection{Alternatif 2 — \textit{Decision Path Navigator}}
+Alternatif ini menawarkan representasi visual berupa alur keputusan interaktif yang memandu pengguna melalui tahapan eksplorasi karier, mulai dari memahami persyaratan pekerjaan hingga mempersiapkan aplikasi. Pendekatan ini memenuhi kebutuhan akan panduan proses yang terstruktur (K3) dan membantu menyederhanakan informasi yang kompleks melalui pembagian langkah-langkah yang lebih mudah diikuti (K1). Struktur tersebut dapat memberikan pengguna gambaran yang lebih jelas mengenai proses yang perlu dilakukan. Namun, alternatif ini tidak menyediakan klarifikasi personal mengenai kecocokan diri (K2) maupun dukungan interpretatif terhadap detail persyaratan pekerjaan (K4), dan peningkatan kepercayaan diri yang dihasilkan bersifat tidak langsung (K5).
+
+\subsubsection{Alternatif 3 — \textit{Conversational Guidance System}}
+Alternatif ini menghadirkan sistem pendamping berbasis percakapan yang memungkinkan pengguna mengajukan pertanyaan, memperoleh klarifikasi terhadap persyaratan pekerjaan, serta menerima arahan mengenai langkah-langkah eksplorasi karier. Melalui interaksi dialogis, sistem dapat memberikan penjelasan yang relevan sesuai konteks kebutuhan pengguna. Pendekatan ini memenuhi berbagai kebutuhan fungsional utama, termasuk penyederhanaan persyaratan pekerjaan (K1), klarifikasi kecocokan profil (K2), pendampingan proses bertahap (K3), interpretasi deskripsi pekerjaan secara situasional (K4), serta dukungan terhadap peningkatan kepercayaan diri pengguna (K5).
+
+\subsection{Analisis Penentuan Solusi}
+Pemilihan solusi dilakukan menggunakan pendekatan \textit{Analytic Hierarchy Process (AHP)} untuk memastikan bahwa keputusan yang diambil bersifat terstruktur dan dapat dipertanggungjawabkan secara metodologis. Kriteria yang digunakan dalam AHP diturunkan dari kebutuhan fungsional, tujuan \textit{usability}, dan \textit{UX goals} yang telah dirumuskan pada Bab III. Kriteria tersebut mencerminkan aspek-aspek yang paling berpengaruh terhadap tantangan utama pengguna, seperti kebutuhan memahami informasi pekerjaan, menilai kecocokan diri, memperoleh panduan proses yang jelas, serta mendapatkan dukungan emosional yang dapat meningkatkan rasa percaya diri.
+
+Bobot pada setiap kriteria ditetapkan berdasarkan tingkat kepentingan relatifnya terhadap permasalahan inti pengguna. Misalnya, klarifikasi kecocokan dan dukungan emosional diberi bobot lebih tinggi karena sangat berkaitan dengan isu \textit{career anxiety} dan \textit{self-efficacy} yang menjadi fokus penelitian ini. Sementara itu, pemahaman informasi dan pendampingan proses tetap diberikan bobot signifikan karena berperan dalam mengurangi beban kognitif selama eksplorasi karier. Dengan dasar tersebut, alternatif solusi kemudian dievaluasi menggunakan kriteria dan bobot sebagai berikut:
+
+\input{tabel/ahp.tex}
+
+Berdasarkan hasil analisis AHP pada tabel di atas, \textit{Conversational Guidance System} (A3) memperoleh nilai total tertinggi dibandingkan alternatif lainnya. Hal ini menunjukkan bahwa pendekatan dialogis adaptif paling mampu memenuhi kriteria utama yang diturunkan dari kebutuhan fungsional dan \textit{UX goals}, terutama dalam aspek klarifikasi kecocokan, pendampingan proses, dan dukungan emosional yang berkaitan langsung dengan peningkatan \textit{self-efficacy} serta penurunan \textit{career anxiety}. Sementara itu, alternatif lain memberikan kontribusi pada aspek tertentu, namun tidak mampu memenuhi keseluruhan kebutuhan secara seimbang. Dengan demikian, solusi yang dipilih untuk dikembangkan lebih lanjut adalah \textit{Conversational Guidance System}. 
+
+\section{Gambaran Konsep Solusi}
+Bagian ini menjelaskan konsep solusi yang dikembangkan berdasarkan hasil analisis pemilihan alternatif pada subbab sebelumnya. Setelah melalui evaluasi kebutuhan fungsional dan aspek-aspek yang memengaruhi pengalaman pengguna selama proses eksplorasi karier, \textit{Conversational Guidance System} ditetapkan sebagai pendekatan desain yang akan dikembangkan lebih lanjut. Untuk memudahkan pemahaman mengenai prinsip kerja dan arah desain solusi, konsep ini dijelaskan menggunakan metafora interaksi yang merepresentasikan peran sistem bagi pengguna dalam konteks \textit{job portal}.
+
+\subsection{Metafora Konseptual — “Pendamping Karier” (\textit{Career Companion})}
+Solusi ini menggunakan metafora Pendamping Karier, yaitu representasi sistem sebagai figur yang berjalan bersama pengguna ketika mereka membaca deskripsi pekerjaan, menilai kecocokan diri, dan mengambil keputusan karier. Berbeda dari sistem \textit{job portal} yang bersifat statis, Pendamping Karier berfungsi sebagai entitas yang dapat diajak berdialog, memberikan penjelasan ketika pengguna merasa bingung, dan menawarkan arahan ketika pengguna kehilangan struktur atau arah. Metafora ini dipilih karena:
+
+\begin{enumerate}
+\item Selaras dengan kebutuhan emosional pengguna muda yang membutuhkan rasa didampingi dan mendapat kepastian ketika membuat keputusan karier.
+\item Merefleksikan kemampuan sistem untuk memberikan penjelasan kontekstual, bukan hanya menampilkan informasi.
+\item Mewakili dukungan yang meningkatkan \textit{self-efficacy}, terutama bagi pengguna yang sering meragukan kemampuan diri atau relevansi pengalaman mereka.
+\item Menciptakan bentuk interaksi yang lebih natural, sebagaimana pengalaman berdiskusi dengan mentor, kakak tingkat, ataupun \textit{career advisor}.
+\end{enumerate}
+
+Dengan metafora ini, pengguna akan memiliki pengalaman menggunakan fitur yang menyerupai \textit{guided exploration} yang adaptif.
+
+\subsection{Konsep Desain Usulan}
+Konsep desain yang diusulkan adalah \textit{Conversational Guidance System} yang berperan sebagai pendamping eksplorasi karier berbasis percakapan. Meskipun solusi ini memiliki potensi untuk mendampingi pengguna dengan lebih personal, pendekatan ini tidak otomatis efektif tanpa prinsip desain yang tepat. Percakapan yang tidak terstruktur dapat membuat respons menjadi ambigu, tidak konsisten, atau gagal membantu pengguna memahami diri dan informasi pekerjaan. Bagi pencari kerja muda yang rentan terhadap \textit{career anxiety} dan memiliki \textit{self-efficacy} yang belum stabil, sistem perlu memberikan kejelasan, rasa kendali, serta arahan yang terarah. Oleh karena itu, desain percakapan memerlukan landasan yang lebih komprehensif agar mampu menyediakan dukungan kognitif dan emosional secara seimbang.
+
+Konsep solusi ini akan dirancang dengan mengintegrasikan tiga landasan desain utama, yaitu \textit{Human–AI Interaction (HAI) principles}, strategi \textit{Prompt Engineering}, dan \textit{GROW Coaching Framework}. Ketiga landasan ini digunakan untuk mengatasi keterbatasan dialog generik, menjaga struktur percakapan tetap jelas dan konsisten, serta menciptakan pengalaman interaksi yang mendukung proses refleksi dan pengambilan keputusan karier secara lebih terarah. Prinsip HAI digunakan untuk memenuhi kebutuhan non-fungsional seperti kejelasan, konsistensi, dan rasa kendali pengguna, yang selaras dengan \textit{usability goals} terkait \textit{effectiveness} dan \textit{error prevention}. Strategi \textit{prompt engineering} diterapkan untuk memastikan respons sistem tetap relevan, stabil, dan sensitif terhadap konteks, sehingga mendukung kebutuhan fungsional dalam memberikan klarifikasi informasi (K1, K2) serta \textit{UX goals} berupa \textit{trust} dan \textit{perceived usefulness}. Sementara itu, \textit{GROW Coaching Framework} digunakan untuk menjawab kebutuhan fungsional terkait pendampingan proses dan peningkatan kepercayaan diri (K3, K5), sekaligus memenuhi \textit{UX goals} yang berfokus pada emotional support dan penguatan \textit{self-efficacy} pengguna. Dengan demikian, ketiga landasan ini berfungsi sebagai fondasi konseptual yang memastikan percakapan tidak hanya informatif, tetapi juga terstruktur, adaptif, dan mendukung proses refleksi yang dibutuhkan pengguna muda dalam mengambil keputusan karier.
+
+Berdasarkan kerangka desain tersebut, pengalaman interaksi pada solusi usulan dapat dipetakan melalui alur proses yang menunjukkan bagaimana pengguna berinteraksi dengan sistem sejak membuka lowongan hingga merumuskan langkah keputusan. Alur ini bertujuan memperlihatkan bagaimana prinsip HAI, mekanisme \textit{prompt engineering}, dan struktur GROW diterapkan dalam percakapan nyata. Berikut adalah gambaran alur interaksi yang mengilustrasikan bagaimana sistem mendampingi pengguna secara bertahap dan kontekstual.
+
+\begin{figure}[H]
+	\centering
+  \captionsetup{justification=centering}
+    	\includegraphics[width=1\textwidth]{image/flow-to-be.png}
+	\caption{Rancangan Alur Interaksi Pengguna pada Job Portal}
+	\label{gambar:flow-to-be.png}
+\end{figure}
+
+Warna pada diagram digunakan untuk membedakan elemen baru yang diperkenalkan dalam solusi usulan. Elemen berwarna biru merepresentasikan komponen usulan yang tidak terdapat pada alur \textit{job portal} konvensional, yaitu mekanisme penawaran bantuan AI dan pemicu masuk ke mode pendampingan percakapan. Sementara itu, blok berwarna kuning menunjukkan \textit{Conversational Flow} sebagai ruang interaksi utama yang menjadi inti dari solusi usulan. Blok ini hanya divisualisasikan secara ringkas pada diagram ini, karena penjabaran struktur percakapan yang lebih lengkap dan terperinci disajikan pada gambar berikutnya.
+
+\begin{figure}[H]
+	\centering
+  \captionsetup{justification=centering}
+    	\includegraphics[width=1\textwidth]{image/conversation-flow.png}
+	\caption{Rancangan Alur Percakapan Bimbingan Personal AI}
+	\label{gambar:conversation-flow.png}
+\end{figure}
+
+Gambar \ref{gambar:flow-to-be} dan Gambar \ref{gambar:conversation-flow} merupakan alur solusi usulan yang dirancang untuk menjawab kebutuhan pengguna yang telah diidentifikasi pada Bab III. Mekanisme percakapan adaptif memungkinkan sistem memenuhi kebutuhan fungsional seperti penyederhanaan persyaratan pekerjaan (K1), klarifikasi kecocokan diri (K2), pendampingan proses eksplorasi (K3), interpretasi deskripsi secara kontekstual (K4), serta peningkatan kepercayaan diri pengguna (K5). Integrasi pendekatan \textit{Human–AI Interaction}, strategi \textit{prompt engineering}, dan struktur GROW memastikan bahwa percakapan berlangsung secara terarah, relevan, dan responsif terhadap tujuan pengguna. Dengan demikian, alur solusi tidak hanya memperbaiki proses navigasi \textit{job portal}, tetapi juga membentuk pengalaman interaksi yang lebih reflektif dan suportif bagi pencari kerja muda.
+
+Dibandingkan dengan proses konvensional pada \textit{job portal}, alur solusi usulan menunjukkan perubahan signifikan dalam cara pengguna dibimbing selama eksplorasi karier. Pada sistem konvensional, pengguna sepenuhnya bertanggung jawab untuk menafsirkan deskripsi pekerjaan, menilai kecocokan diri, dan menentukan langkah selanjutnya tanpa dukungan interpretatif atau struktural. Proses eksplorasi berjalan linear dan informasional, di mana portal hanya berfungsi sebagai penyedia daftar lowongan tanpa kemampuan memahami tujuan maupun kondisi emosional pengguna.
+
+Perbandingan ini memperlihatkan bagaimana solusi usulan memberikan peningkatan nyata pada pemahaman informasi, pengambilan keputusan, dan dukungan emosional, sehingga lebih selaras dengan kebutuhan pencari kerja muda dalam konteks digital. 
+
