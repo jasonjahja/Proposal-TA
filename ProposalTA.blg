@@ -1,16 +1,16 @@
 [0] Config.pm:307> INFO - This is Biber 2.19
 [0] Config.pm:310> INFO - Logfile is 'ProposalTA.blg'
-[102] biber-MSWIN64:340> INFO - === 
-[140] Biber.pm:419> INFO - Reading 'ProposalTA.bcf'
-[328] Biber.pm:979> INFO - Found 28 citekeys in bib section 0
-[341] Biber.pm:4419> INFO - Processing section 0
-[353] Biber.pm:4610> INFO - Looking for bibtex file 'daftar-pustaka.bib' for section 0
-[403] bibtex.pm:1713> INFO - LaTeX decoding ...
-[459] bibtex.pm:1519> INFO - Found BibTeX data source 'daftar-pustaka.bib'
-[747] UCollate.pm:68> INFO - Overriding locale 'indonesian' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[748] UCollate.pm:68> INFO - Overriding locale 'indonesian' defaults 'variable = shifted' with 'variable = non-ignorable'
-[748] UCollate.pm:68> INFO - Overriding locale 'indonesian' defaults 'level = 4' with 'level = 2'
-[748] Biber.pm:4239> INFO - Sorting list 'cms/global//global/global' of type 'entry' with template 'cms' and locale 'indonesian'
-[748] Biber.pm:4245> INFO - No sort tailoring available for locale 'indonesian'
-[801] bbl.pm:660> INFO - Writing 'ProposalTA.bbl' with encoding 'UTF-8'
-[831] bbl.pm:763> INFO - Output to ProposalTA.bbl
+[217] biber-MSWIN64:340> INFO - === 
+[289] Biber.pm:419> INFO - Reading 'ProposalTA.bcf'
+[714] Biber.pm:979> INFO - Found 36 citekeys in bib section 0
+[745] Biber.pm:4419> INFO - Processing section 0
+[774] Biber.pm:4610> INFO - Looking for bibtex file 'daftar-pustaka.bib' for section 0
+[886] bibtex.pm:1713> INFO - LaTeX decoding ...
+[1031] bibtex.pm:1519> INFO - Found BibTeX data source 'daftar-pustaka.bib'
+[1876] UCollate.pm:68> INFO - Overriding locale 'indonesian' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[1876] UCollate.pm:68> INFO - Overriding locale 'indonesian' defaults 'variable = shifted' with 'variable = non-ignorable'
+[1876] UCollate.pm:68> INFO - Overriding locale 'indonesian' defaults 'level = 4' with 'level = 2'
+[1876] Biber.pm:4239> INFO - Sorting list 'cms/global//global/global' of type 'entry' with template 'cms' and locale 'indonesian'
+[1877] Biber.pm:4245> INFO - No sort tailoring available for locale 'indonesian'
+[2035] bbl.pm:660> INFO - Writing 'ProposalTA.bbl' with encoding 'UTF-8'
+[2114] bbl.pm:763> INFO - Output to ProposalTA.bbl

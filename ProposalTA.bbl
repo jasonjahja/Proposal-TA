@@ -110,6 +110,37 @@
       \verb 10.47134/pjp.v1i3.2004
       \endverb
     \endentry
+    \entry{Aji2022}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=626a8430de6917331c3ff874b84cdaae}{%
+           family={Aji},
+           familyi={A\bibinitperiod},
+           given={Darmawan},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{626a8430de6917331c3ff874b84cdaae}
+      \strng{fullhash}{626a8430de6917331c3ff874b84cdaae}
+      \strng{bibnamehash}{626a8430de6917331c3ff874b84cdaae}
+      \strng{authorbibnamehash}{626a8430de6917331c3ff874b84cdaae}
+      \strng{authornamehash}{626a8430de6917331c3ff874b84cdaae}
+      \strng{authorfullhash}{626a8430de6917331c3ff874b84cdaae}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{10}
+      \field{title}{Mastering Inner Game}
+      \field{year}{2022}
+      \verb{urlraw}
+      \verb https://darmawanaji.com/mastering-inner-game/
+      \endverb
+      \verb{url}
+      \verb https://darmawanaji.com/mastering-inner-game/
+      \endverb
+    \endentry
     \entry{Amershi2019}{inproceedings}{}
       \name{author}{13}{}{%
         {{un=0,uniquepart=base,hash=7098a2847ed504c65ef57236d3a25cc9}{%
@@ -258,6 +289,66 @@
       \endverb
       \verb{url}
       \verb https://jurnal.causalita.com/index.php/cshttps://doi.org/10.62260/causalita.v3i1.430
+      \endverb
+    \endentry
+    \entry{Bardusova2025}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=229f347fc808661fff236ea97d25deb7}{%
+           family={Bardusova},
+           familyi={B\bibinitperiod},
+           given={Kristina},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{229f347fc808661fff236ea97d25deb7}
+      \strng{fullhash}{229f347fc808661fff236ea97d25deb7}
+      \strng{bibnamehash}{229f347fc808661fff236ea97d25deb7}
+      \strng{authorbibnamehash}{229f347fc808661fff236ea97d25deb7}
+      \strng{authornamehash}{229f347fc808661fff236ea97d25deb7}
+      \strng{authorfullhash}{229f347fc808661fff236ea97d25deb7}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Master the GROW Model: A Comprehensive Guide for Effective Coaching}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://www.effy.ai/blog/grow-model
+      \endverb
+      \verb{url}
+      \verb https://www.effy.ai/blog/grow-model
+      \endverb
+    \endentry
+    \entry{Bawany2023}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=ccdd9064984f636486726cf37a0e5c6e}{%
+           family={Bawany},
+           familyi={B\bibinitperiod},
+           given={Sattar},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ccdd9064984f636486726cf37a0e5c6e}
+      \strng{fullhash}{ccdd9064984f636486726cf37a0e5c6e}
+      \strng{bibnamehash}{ccdd9064984f636486726cf37a0e5c6e}
+      \strng{authorbibnamehash}{ccdd9064984f636486726cf37a0e5c6e}
+      \strng{authornamehash}{ccdd9064984f636486726cf37a0e5c6e}
+      \strng{authorfullhash}{ccdd9064984f636486726cf37a0e5c6e}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{The G.R.O.W. Model for Performance Coaching}
+      \field{year}{2023}
+      \verb{urlraw}
+      \verb https://www.disruptiveleadership.institute/grow_model/
+      \endverb
+      \verb{url}
+      \verb https://www.disruptiveleadership.institute/grow_model/
       \endverb
     \endentry
     \entry{Brown2020}{article}{}
@@ -673,49 +764,6 @@
       \endverb
       \keyw{User Experience (UX),User-Centred De-sign,hedonic quality,well-being}
     \endentry
-    \entry{TingkatAkhirDiInstitutTeknologiDanSainsMandalaJember2024}{report}{}
-      \name{author}{3}{}{%
-        {{un=0,uniquepart=base,hash=20dd4c0c1031764fa7aa170d162f2878}{%
-           family={Jember},
-           familyi={J\bibinitperiod},
-           given={Mahasiswa\bibnamedelimb Tingkat\bibnamedelimb Akhir\bibnamedelimb Di\bibnamedelimb Institut\bibnamedelimb Teknologi\bibnamedelimb Dan\bibnamedelimb Sains\bibnamedelima Mandala},
-           giveni={M\bibinitperiod\bibinitdelim T\bibinitperiod\bibinitdelim A\bibinitperiod\bibinitdelim D\bibinitperiod\bibinitdelim I\bibinitperiod\bibinitdelim T\bibinitperiod\bibinitdelim D\bibinitperiod\bibinitdelim S\bibinitperiod\bibinitdelim M\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=d93cc46d5e70046f76a7568a8e1c8dea}{%
-           family={Sari},
-           familyi={S\bibinitperiod},
-           given={Anggraeni\bibnamedelima Swastika},
-           giveni={A\bibinitperiod\bibinitdelim S\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=ba7fa5015c34deae75e386852aa9d64b}{%
-           family={Linsiya},
-           familyi={L\bibinitperiod},
-           given={Ria\bibnamedelima Wiyatfi},
-           giveni={R\bibinitperiod\bibinitdelim W\bibinitperiod},
-           givenun=0}}%
-      }
-      \strng{namehash}{5d77972aee9299fc7b0f26b77fb71413}
-      \strng{fullhash}{5d77972aee9299fc7b0f26b77fb71413}
-      \strng{bibnamehash}{5d77972aee9299fc7b0f26b77fb71413}
-      \strng{authorbibnamehash}{5d77972aee9299fc7b0f26b77fb71413}
-      \strng{authornamehash}{5d77972aee9299fc7b0f26b77fb71413}
-      \strng{authorfullhash}{5d77972aee9299fc7b0f26b77fb71413}
-      \field{sortinit}{J}
-      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{issue}{1}
-      \field{journaltitle}{Jurnal Insight Fakultas Psikologi Universitas Muhammadiyah Jember |}
-      \field{title}{Hubungan Self Efficacy Dengan Future Career Anxiety Pada Mahasiswa Tingkat Akhir Di Institut Teknologi Dan Sains Mandala Jember}
-      \field{type}{techreport}
-      \field{volume}{20}
-      \field{year}{2024}
-      \field{pages}{2503\bibrangedash 0949}
-      \range{pages}{447}
-      \keyw{future career anxiety,self efficacy,students}
-    \endentry
     \entry{Ji2024}{article}{}
       \name{author}{13}{}{%
         {{un=0,uniquepart=base,hash=24b318d147ffe07cf3d183806694085a}{%
@@ -989,6 +1037,47 @@
       \verb http://arxiv.org/abs/2205.11916
       \endverb
     \endentry
+    \entry{Koutroubas2022}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=234886f343aceb7a318ec389db9463f0}{%
+           family={Koutroubas},
+           familyi={K\bibinitperiod},
+           given={Virginia},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3bb8fec94fa54d1a5fc7ba34a670ad6b}{%
+           family={Galanakis},
+           familyi={G\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {David Publishing Company}%
+      }
+      \strng{namehash}{256de075724b17f78760af4c8c607d6c}
+      \strng{fullhash}{256de075724b17f78760af4c8c607d6c}
+      \strng{bibnamehash}{256de075724b17f78760af4c8c607d6c}
+      \strng{authorbibnamehash}{256de075724b17f78760af4c8c607d6c}
+      \strng{authornamehash}{256de075724b17f78760af4c8c607d6c}
+      \strng{authorfullhash}{256de075724b17f78760af4c8c607d6c}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{issn}{21595542}
+      \field{issue}{6}
+      \field{journaltitle}{Journal of Psychology Research}
+      \field{month}{6}
+      \field{title}{Bandura’s Social Learning Theory and Its Importance in the Organizational Psychology Context}
+      \field{volume}{12}
+      \field{year}{2022}
+      \verb{doi}
+      \verb 10.17265/2159-5542/2022.06.001
+      \endverb
+    \endentry
     \entry{Kusal2022}{article}{}
       \name{author}{6}{}{%
         {{un=0,uniquepart=base,hash=a86c080f3f835c38e31d284fbf52749e}{%
@@ -1180,6 +1269,43 @@
       \endverb
       \keyw{Higher Education Graduates,Job search anxiety,Self-concept,Self-regulation ABSTRAK}
     \endentry
+    \entry{Panchal2020}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=7ba0c54b22f59eb210ba49a8b7dda252}{%
+           family={Panchal},
+           familyi={P\bibinitperiod},
+           given={Sasikala},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f3693b980158700d29be91334060d0fb}{%
+           family={Riddell},
+           familyi={R\bibinitperiod},
+           given={Patricia},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{970da2248c89131864129dc913378075}
+      \strng{fullhash}{970da2248c89131864129dc913378075}
+      \strng{bibnamehash}{970da2248c89131864129dc913378075}
+      \strng{authorbibnamehash}{970da2248c89131864129dc913378075}
+      \strng{authornamehash}{970da2248c89131864129dc913378075}
+      \strng{authorfullhash}{970da2248c89131864129dc913378075}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{issn}{1748-1104}
+      \field{issue}{2}
+      \field{journaltitle}{The Coaching Psychologist}
+      \field{title}{The GROWS Model: Extending the GROW Coaching Model to Support Behavioural Change}
+      \field{volume}{16}
+      \field{year}{2020}
+      \field{pages}{12}
+      \range{pages}{1}
+      \keyw{GROW coaching model,GROWS coaching model,Health Process Action Approach (HAPA),behavioural change,self-efficacy 2}
+    \endentry
     \entry{Parsakia2023}{article}{}
       \name{author}{1}{}{%
         {{un=0,uniquepart=base,hash=c0253d58d43ef77e602d275c2b61aca2}{%
@@ -1360,6 +1486,36 @@
       \field{type}{techreport}
       \field{year}{2015}
     \endentry
+    \entry{Riddett2021}{misc}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=62fc17da35ddbedd3279941f54799ab7}{%
+           family={Riddett},
+           familyi={R\bibinitperiod},
+           given={Andy},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{62fc17da35ddbedd3279941f54799ab7}
+      \strng{fullhash}{62fc17da35ddbedd3279941f54799ab7}
+      \strng{bibnamehash}{62fc17da35ddbedd3279941f54799ab7}
+      \strng{authorbibnamehash}{62fc17da35ddbedd3279941f54799ab7}
+      \strng{authornamehash}{62fc17da35ddbedd3279941f54799ab7}
+      \strng{authorfullhash}{62fc17da35ddbedd3279941f54799ab7}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Coaching for Performance by Sir John Whitmore – Review and take-aways Part 1}
+      \field{year}{2021}
+      \verb{urlraw}
+      \verb https://www.linkedin.com/pulse/coaching-performance-sir-john-whitmore-review-part-1-andy-riddett/
+      \endverb
+      \verb{url}
+      \verb https://www.linkedin.com/pulse/coaching-performance-sir-john-whitmore-review-part-1-andy-riddett/
+      \endverb
+    \endentry
     \entry{Rohrer2022}{misc}{}
       \name{author}{1}{}{%
         {{un=0,uniquepart=base,hash=0ed5899df14963cb381a4fd2c159dd1b}{%
@@ -1389,6 +1545,43 @@
       \verb{url}
       \verb https://www.nngroup.com/articles/which-ux-research-methods/
       \endverb
+    \endentry
+    \entry{SwastikaSari2024}{report}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=d93cc46d5e70046f76a7568a8e1c8dea}{%
+           family={Sari},
+           familyi={S\bibinitperiod},
+           given={Anggraeni\bibnamedelima Swastika},
+           giveni={A\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ba7fa5015c34deae75e386852aa9d64b}{%
+           family={Linsiya},
+           familyi={L\bibinitperiod},
+           given={Ria\bibnamedelima Wiyatfi},
+           giveni={R\bibinitperiod\bibinitdelim W\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{8282c0055f9831d00328985efb76be5c}
+      \strng{fullhash}{8282c0055f9831d00328985efb76be5c}
+      \strng{bibnamehash}{8282c0055f9831d00328985efb76be5c}
+      \strng{authorbibnamehash}{8282c0055f9831d00328985efb76be5c}
+      \strng{authornamehash}{8282c0055f9831d00328985efb76be5c}
+      \strng{authorfullhash}{8282c0055f9831d00328985efb76be5c}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issue}{1}
+      \field{journaltitle}{Jurnal Insight Fakultas Psikologi Universitas Muhammadiyah Jember |}
+      \field{title}{Hubungan Self Efficacy Dengan Future Career Anxiety Pada Mahasiswa Tingkat Akhir Di Institut Teknologi Dan Sains Mandala Jember}
+      \field{type}{techreport}
+      \field{volume}{20}
+      \field{year}{2024}
+      \field{pages}{2503\bibrangedash 0949}
+      \range{pages}{447}
+      \keyw{future career anxiety,self efficacy,students}
     \endentry
     \entry{MayangSari2024}{report}{}
       \name{author}{1}{}{%
@@ -1426,6 +1619,45 @@
       \verb http://studentjournal.umpo.ac.id/index.php/tarbawi
       \endverb
       \keyw{Achievement Motivation,Self Efficacy,Social Support,Student Learning Achievement}
+    \endentry
+    \entry{Sharp2019}{book}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=3c13b944e2b68ee928fb824b303ed11f}{%
+           family={Sharp},
+           familyi={S\bibinitperiod},
+           given={Helen},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b63a3a4f037d8449395335bf9703194a}{%
+           family={Rogers},
+           familyi={R\bibinitperiod},
+           given={Yvonne},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bfa7da93edab02bc2f7734b80f61f6db}{%
+           family={Preece},
+           familyi={P\bibinitperiod},
+           given={Jennifer},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{461b8942ea823226e251021ef6921278}
+      \strng{fullhash}{461b8942ea823226e251021ef6921278}
+      \strng{bibnamehash}{461b8942ea823226e251021ef6921278}
+      \strng{authorbibnamehash}{461b8942ea823226e251021ef6921278}
+      \strng{authornamehash}{461b8942ea823226e251021ef6921278}
+      \strng{authorfullhash}{461b8942ea823226e251021ef6921278}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{5}
+      \field{title}{INTERACTION DESIGN beyond human-computer interaction}
+      \field{year}{2019}
+      \field{pages}{1\bibrangedash 657}
+      \range{pages}{657}
     \endentry
     \entry{Sinamarta2023}{article}{}
       \name{author}{3}{}{%
@@ -1603,6 +1835,36 @@
       \endverb
       \verb{url}
       \verb http://arxiv.org/abs/2201.11903
+      \endverb
+    \endentry
+    \entry{Winter2014}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=e9cd2fd4490390910d6c6c808e4505e6}{%
+           family={Winter},
+           familyi={W\bibinitperiod},
+           given={Theo},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e9cd2fd4490390910d6c6c808e4505e6}
+      \strng{fullhash}{e9cd2fd4490390910d6c6c808e4505e6}
+      \strng{bibnamehash}{e9cd2fd4490390910d6c6c808e4505e6}
+      \strng{authorbibnamehash}{e9cd2fd4490390910d6c6c808e4505e6}
+      \strng{authornamehash}{e9cd2fd4490390910d6c6c808e4505e6}
+      \strng{authorfullhash}{e9cd2fd4490390910d6c6c808e4505e6}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{title}{In a Nutshell: GROW Coaching Model}
+      \field{year}{2014}
+      \verb{urlraw}
+      \verb https://blog.hptbydts.com/in-a-nutshell-grow-coaching-model
+      \endverb
+      \verb{url}
+      \verb https://blog.hptbydts.com/in-a-nutshell-grow-coaching-model
       \endverb
     \endentry
     \entry{Zhou2023}{article}{}
