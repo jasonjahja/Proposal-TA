@@ -247,6 +247,46 @@
       \endverb
       \keyw{AI-infused systems,Design guidelines,Human-AI interaction}
     \endentry
+    \entry{Armstrong2014}{book}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=28f75cf4d9684607f920c36308f526d7}{%
+           family={Armstrong},
+           familyi={A\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6cd4e0e2ea68e8fabee98575e6f3f707}{%
+           family={Taylor},
+           familyi={T\bibinitperiod},
+           given={Stephen},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{a4013b28f2f46f83fb909c7dd51c29d5}
+      \strng{fullhash}{a4013b28f2f46f83fb909c7dd51c29d5}
+      \strng{bibnamehash}{a4013b28f2f46f83fb909c7dd51c29d5}
+      \strng{authorbibnamehash}{a4013b28f2f46f83fb909c7dd51c29d5}
+      \strng{authornamehash}{a4013b28f2f46f83fb909c7dd51c29d5}
+      \strng{authorfullhash}{a4013b28f2f46f83fb909c7dd51c29d5}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{13}
+      \field{isbn}{9780749469658}
+      \field{title}{ARMSTRONG'S HANDBOOK OF HUMAN RESOURCE MANAGEMENT PRACTICE}
+      \field{year}{2014}
+      \field{pages}{1\bibrangedash 440}
+      \range{pages}{440}
+      \verb{urlraw}
+      \verb www.koganpage.com
+      \endverb
+      \verb{url}
+      \verb www.koganpage.com
+      \endverb
+    \endentry
     \entry{Asyiah2025}{article}{}
       \name{author}{2}{}{%
         {{un=0,uniquepart=base,hash=756fe125d570b136af949213a4bcd777}{%
@@ -677,6 +717,53 @@
       \field{year}{2024}
       \field{pages}{115\bibrangedash 122}
       \range{pages}{8}
+    \endentry
+    \entry{Faliagka2012}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=ba2f31a1226ab5f1e51306a9c52a33e5}{%
+           family={Faliagka},
+           familyi={F\bibinitperiod},
+           given={Evanthia},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0dbf2a9d3afed3dfc64d550a4912abc2}{%
+           family={Tsakalidis},
+           familyi={T\bibinitperiod},
+           given={Athanasios},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=17a43811e4537262aa335119c4935fab}{%
+           family={Tzimas},
+           familyi={T\bibinitperiod},
+           given={Giannis},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{2dc88e4474318195809f1b68f807ea10}
+      \strng{fullhash}{2dc88e4474318195809f1b68f807ea10}
+      \strng{bibnamehash}{2dc88e4474318195809f1b68f807ea10}
+      \strng{authorbibnamehash}{2dc88e4474318195809f1b68f807ea10}
+      \strng{authornamehash}{2dc88e4474318195809f1b68f807ea10}
+      \strng{authorfullhash}{2dc88e4474318195809f1b68f807ea10}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{author}
+      \field{issn}{10662243}
+      \field{issue}{5}
+      \field{journaltitle}{Internet Research}
+      \field{month}{10}
+      \field{title}{An integrated e-recruitment system for automated personality mining and applicant ranking}
+      \field{volume}{22}
+      \field{year}{2012}
+      \field{pages}{551\bibrangedash 568}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1108/10662241211271545
+      \endverb
+      \keyw{Analytic hierarchy process,Data mining,E-recruitment,Human resource management,Personality,Personality mining,Recommendation systems,Recruitment,Selection,Social networking sites}
     \endentry
     \entry{Gu2023}{article}{}
       \name{author}{4}{}{%

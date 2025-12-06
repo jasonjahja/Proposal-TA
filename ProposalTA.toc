@@ -42,6 +42,10 @@
 \babel@toc {indonesian}{}\relax 
 \babel@toc {english}{}\relax 
 \babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
 \contentsline {section}{\numberline {II.2}\textit {Chatbot} sebagai Agen Percakapan dalam Desain Interaksi Digital}{7}{section.2.2}%
 \babel@toc {english}{}\relax 
 \babel@toc {indonesian}{}\relax 
@@ -174,30 +178,25 @@
 \babel@toc {indonesian}{}\relax 
 \babel@toc {english}{}\relax 
 \babel@toc {indonesian}{}\relax 
-\contentsline {section}{\numberline {II.12}Penelitian Terkait dan Celah Penelitian}{21}{section.2.12}%
+\contentsline {section}{\numberline {II.12}Penelitian Terkait dan Celah Penelitian}{22}{section.2.12}%
 \contentsline {subsection}{\numberline {II.12.1}\textit {Implementation of Digital Career Guidance Through a Chatbot Based on the Smart-Method}}{22}{subsection.2.12.1}%
 \contentsline {subsection}{\numberline {II.12.2}\textit {Reducing Career Path Anxiety among Vocational Students with an AI-Driven Career Guidance System Integrating Skills Mapping, Adaptive Mentoring, and Real-Time Labor Market Intelligence}}{23}{subsection.2.12.2}%
-\contentsline {chapter}{\numberline {III}ANALISIS MASALAH}{25}{chapter.3}%
-\contentsline {section}{\numberline {III.1}Perencanaan}{25}{section.3.1}%
-\contentsline {subsection}{\numberline {III.1.1}Cakupan Kajian}{25}{subsection.3.1.1}%
-\contentsline {subsubsection}{\numberline {III.1.1.1}Domain Penelitian}{26}{subsubsection.3.1.1.1}%
-\contentsline {subsubsection}{\numberline {III.1.1.2}Karakteristik dan Profil Pengguna}{26}{subsubsection.3.1.1.2}%
+\contentsline {chapter}{\numberline {III}ANALISIS MASALAH}{26}{chapter.3}%
+\contentsline {section}{\numberline {III.1}Perencanaan}{26}{section.3.1}%
+\contentsline {subsection}{\numberline {III.1.1}Cakupan Kajian}{26}{subsection.3.1.1}%
+\contentsline {subsubsection}{\numberline {III.1.1.1}Domain Penelitian}{27}{subsubsection.3.1.1.1}%
+\contentsline {subsubsection}{\numberline {III.1.1.2}Karakteristik dan Profil Pengguna}{27}{subsubsection.3.1.1.2}%
 \babel@toc {english}{}\relax 
 \babel@toc {indonesian}{}\relax 
 \babel@toc {english}{}\relax 
 \babel@toc {indonesian}{}\relax 
-\contentsline {subsubsection}{\numberline {III.1.1.3}Platform yang Diteliti}{27}{subsubsection.3.1.1.3}%
+\contentsline {subsubsection}{\numberline {III.1.1.3}Platform yang Diteliti}{28}{subsubsection.3.1.1.3}%
 \babel@toc {english}{}\relax 
 \babel@toc {indonesian}{}\relax 
 \babel@toc {english}{}\relax 
 \babel@toc {indonesian}{}\relax 
-\contentsline {subsection}{\numberline {III.1.2}Strategi \textit {Data Gathering}}{27}{subsection.3.1.2}%
-\contentsline {section}{\numberline {III.2}\textit {Understanding Context of Use}}{29}{section.3.2}%
-\babel@toc {english}{}\relax 
-\babel@toc {indonesian}{}\relax 
-\babel@toc {english}{}\relax 
-\babel@toc {indonesian}{}\relax 
-\contentsline {subsection}{\numberline {III.2.1}Alur Interaksi Pengguna pada \textit {Job Portal} Saat Ini}{31}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {III.1.2}Strategi \textit {Data Gathering}}{28}{subsection.3.1.2}%
+\contentsline {section}{\numberline {III.2}\textit {Understanding Context of Use}}{30}{section.3.2}%
 \babel@toc {english}{}\relax 
 \babel@toc {indonesian}{}\relax 
 \babel@toc {english}{}\relax 
@@ -206,33 +205,7 @@
 \babel@toc {indonesian}{}\relax 
 \babel@toc {english}{}\relax 
 \babel@toc {indonesian}{}\relax 
-\contentsline {section}{\numberline {III.3}\textit {Specify User Needs}}{33}{section.3.3}%
-\contentsline {subsection}{\numberline {III.3.1}Kebutuhan Fungsional}{33}{subsection.3.3.1}%
-\contentsline {subsection}{\numberline {III.3.2}Kebutuhan Nonfungsional}{35}{subsection.3.3.2}%
-\contentsline {subsection}{\numberline {III.3.3}\textit {Usability Goals} dan \textit {UX Goals}}{36}{subsection.3.3.3}%
-\contentsline {chapter}{\numberline {IV}GAMBARAN SOLUSI}{39}{chapter.4}%
-\contentsline {section}{\numberline {IV.1}Analisis Pemilihan Solusi}{39}{section.4.1}%
-\contentsline {subsection}{\numberline {IV.1.1}Alternatif Solusi}{39}{subsection.4.1.1}%
-\contentsline {subsubsection}{\numberline {IV.1.1.1}Alternatif 1 — \textit {Matching Insight Engine}}{39}{subsubsection.4.1.1.1}%
-\contentsline {subsubsection}{\numberline {IV.1.1.2}Alternatif 2 — \textit {Decision Path Navigator}}{40}{subsubsection.4.1.1.2}%
-\contentsline {subsubsection}{\numberline {IV.1.1.3}Alternatif 3 — \textit {Conversational Guidance System}}{40}{subsubsection.4.1.1.3}%
-\contentsline {subsection}{\numberline {IV.1.2}Analisis Penentuan Solusi}{40}{subsection.4.1.2}%
-\contentsline {section}{\numberline {IV.2}Gambaran Konsep Solusi}{41}{section.4.2}%
-\contentsline {subsection}{\numberline {IV.2.1}Metafora Konseptual — “Pendamping Karier” (\textit {Career Companion})}{42}{subsection.4.2.1}%
-\contentsline {subsection}{\numberline {IV.2.2}Konsep Desain Usulan}{42}{subsection.4.2.2}%
-\contentsline {chapter}{\numberline {V}RENCANA SELANJUTNYA}{47}{chapter.5}%
-\contentsline {section}{\numberline {V.1}Rencana Implementasi Prototipe}{47}{section.5.1}%
-\contentsline {subsection}{\numberline {V.1.1}Tujuan Implementasi}{47}{subsection.5.1.1}%
-\contentsline {subsection}{\numberline {V.1.2}Lingkup Prototipe}{47}{subsection.5.1.2}%
-\contentsline {subsection}{\numberline {V.1.3}\textit {Tools} dan Platform}{48}{subsection.5.1.3}%
-\contentsline {subsection}{\numberline {V.1.4}Rencana Pengembangan}{48}{subsection.5.1.4}%
-\contentsline {section}{\numberline {V.2}Desain Pengujian dan Evaluasi}{48}{section.5.2}%
-\contentsline {subsection}{\numberline {V.2.1}Tujuan Pengujian}{49}{subsection.5.2.1}%
-\contentsline {subsection}{\numberline {V.2.2}Metode dan Instrumen Pengujian}{49}{subsection.5.2.2}%
-\contentsline {subsection}{\numberline {V.2.3}Rencana Validasi}{50}{subsection.5.2.3}%
-\contentsline {section}{\numberline {V.3}Analisis Risiko dan Mitigasi}{50}{section.5.3}%
-\contentsline {subsection}{\numberline {V.3.1}Identifikasi Risiko}{51}{subsection.5.3.1}%
-\contentsline {subsection}{\numberline {V.3.2}Strategi Mitigasi}{51}{subsection.5.3.2}%
+\contentsline {subsection}{\numberline {III.2.1}Alur Interaksi Pengguna pada \textit {Job Portal} Saat Ini}{32}{subsection.3.2.1}%
 \babel@toc {english}{}\relax 
 \babel@toc {indonesian}{}\relax 
 \babel@toc {english}{}\relax 
@@ -241,8 +214,33 @@
 \babel@toc {indonesian}{}\relax 
 \babel@toc {english}{}\relax 
 \babel@toc {indonesian}{}\relax 
-\babel@toc {english}{}\relax 
-\babel@toc {indonesian}{}\relax 
+\contentsline {section}{\numberline {III.3}\textit {Specify User Needs}}{34}{section.3.3}%
+\contentsline {subsection}{\numberline {III.3.1}Kebutuhan Fungsional}{34}{subsection.3.3.1}%
+\contentsline {subsection}{\numberline {III.3.2}Kebutuhan Nonfungsional}{36}{subsection.3.3.2}%
+\contentsline {subsection}{\numberline {III.3.3}\textit {Usability Goals} dan \textit {UX Goals}}{37}{subsection.3.3.3}%
+\contentsline {chapter}{\numberline {IV}GAMBARAN SOLUSI}{40}{chapter.4}%
+\contentsline {section}{\numberline {IV.1}Analisis Pemilihan Solusi}{40}{section.4.1}%
+\contentsline {subsection}{\numberline {IV.1.1}Alternatif Solusi}{40}{subsection.4.1.1}%
+\contentsline {subsubsection}{\numberline {IV.1.1.1}Alternatif 1 — \textit {Matching Insight Engine}}{40}{subsubsection.4.1.1.1}%
+\contentsline {subsubsection}{\numberline {IV.1.1.2}Alternatif 2 — \textit {Decision Path Navigator}}{41}{subsubsection.4.1.1.2}%
+\contentsline {subsubsection}{\numberline {IV.1.1.3}Alternatif 3 — \textit {Conversational Guidance System}}{41}{subsubsection.4.1.1.3}%
+\contentsline {subsection}{\numberline {IV.1.2}Analisis Penentuan Solusi}{41}{subsection.4.1.2}%
+\contentsline {section}{\numberline {IV.2}Gambaran Konsep Solusi}{42}{section.4.2}%
+\contentsline {subsection}{\numberline {IV.2.1}Metafora Konseptual — “Pendamping Karier” (\textit {Career Companion})}{43}{subsection.4.2.1}%
+\contentsline {subsection}{\numberline {IV.2.2}Konsep Desain Usulan}{43}{subsection.4.2.2}%
+\contentsline {chapter}{\numberline {V}RENCANA SELANJUTNYA}{48}{chapter.5}%
+\contentsline {section}{\numberline {V.1}Rencana Implementasi Prototipe}{48}{section.5.1}%
+\contentsline {subsection}{\numberline {V.1.1}Tujuan Implementasi}{48}{subsection.5.1.1}%
+\contentsline {subsection}{\numberline {V.1.2}Lingkup Prototipe}{48}{subsection.5.1.2}%
+\contentsline {subsection}{\numberline {V.1.3}\textit {Tools} dan Platform}{49}{subsection.5.1.3}%
+\contentsline {subsection}{\numberline {V.1.4}Rencana Pengembangan}{49}{subsection.5.1.4}%
+\contentsline {section}{\numberline {V.2}Desain Pengujian dan Evaluasi}{49}{section.5.2}%
+\contentsline {subsection}{\numberline {V.2.1}Tujuan Pengujian}{50}{subsection.5.2.1}%
+\contentsline {subsection}{\numberline {V.2.2}Metode dan Instrumen Pengujian}{50}{subsection.5.2.2}%
+\contentsline {subsection}{\numberline {V.2.3}Rencana Validasi}{51}{subsection.5.2.3}%
+\contentsline {section}{\numberline {V.3}Analisis Risiko dan Mitigasi}{51}{section.5.3}%
+\contentsline {subsection}{\numberline {V.3.1}Identifikasi Risiko}{52}{subsection.5.3.1}%
+\contentsline {subsection}{\numberline {V.3.2}Strategi Mitigasi}{52}{subsection.5.3.2}%
 \babel@toc {english}{}\relax 
 \babel@toc {indonesian}{}\relax 
 \babel@toc {english}{}\relax 
@@ -305,5 +303,19 @@
 \babel@toc {indonesian}{}\relax 
 \babel@toc {english}{}\relax 
 \babel@toc {indonesian}{}\relax 
-\contentsline {chapter}{LAMPIRAN A. Pertanyaan \textit {Survey}}{58}{appendix*.10}%
-\contentsline {chapter}{LAMPIRAN B: Pertanyaan \textit {Interview}}{60}{appendix*.11}%
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {indonesian}{}\relax 
+\contentsline {chapter}{LAMPIRAN A. Pertanyaan \textit {Survey}}{59}{appendix*.10}%
+\contentsline {chapter}{LAMPIRAN B: Pertanyaan \textit {Interview}}{61}{appendix*.11}%
